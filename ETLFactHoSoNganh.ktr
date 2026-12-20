@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <transformation>
   <info>
-    <name>ELTDimGioitinh</name>
+    <name>ETLFactHoSoNganh</name>
     <description/>
     <extended_description/>
     <trans_version/>
     <trans_type>Normal</trans_type>
     <directory>/</directory>
-    <filename>D:\Datawarehouse\ELTDimGioitinh.ktr</filename>
+    <filename>D:\workYear3\DW\ETLFactHoSoNganh.ktr</filename>
     <parameters>
     </parameters>
     <log>
@@ -427,9 +427,9 @@
     <clusterschemas>
     </clusterschemas>
     <created_user>-</created_user>
-    <created_date>2026/12/18 11:34:47.516</created_date>
+    <created_date>2026/12/20 15:15:53.851</created_date>
     <modified_user>-</modified_user>
-    <modified_date>2026/12/18 11:34:47.516</modified_date>
+    <modified_date>2026/12/20 15:15:53.851</modified_date>
     <key_for_session_key/>
     <is_key_private>N</is_key_private>
   </info>
@@ -453,68 +453,59 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>DB_Nguon</connection>
-    <sql>SELECT -1 AS MaGioiTinh, N'Không xác định' AS TenGioiTinh
-UNION ALL
-SELECT 0, N'Chưa chọn'
-UNION ALL
-SELECT 1, N'Nam'
-UNION ALL
-SELECT 2, N'Nữ';</sql>
+    <connection>DWCK</connection>
+    <sql>WITH RawNganh AS (
+    -- Nhánh 1: Ngành trực tuyến (StudyModeKey = 1)
+    SELECT
+        d.id AS SourceApplicationID,
+        CASE
+            WHEN d.Ngaytao IS NOT NULL THEN CONVERT(INT, CONVERT(CHAR(8), d.Ngaytao, 112))
+            WHEN d.Datetao IS NOT NULL THEN CONVERT(INT, CONVERT(CHAR(8), d.Datetao, 112))
+            ELSE 0
+        END AS CreatedDateKey,
+        CAST(LTRIM(RTRIM(d.NganhTructuyen)) AS NVARCHAR(50)) AS NganhCode,
+        1 AS StudyModeKey
+    FROM CCETuyensinh.dbo.Dangky d
+    WHERE ISNULL(d.del, 0) = 0
+      AND d.NganhTructuyen IS NOT NULL
+      AND LTRIM(RTRIM(CAST(d.NganhTructuyen AS NVARCHAR(50)))) NOT IN (N'', N'0')
+
+    UNION
+
+    -- Nhánh 2: Ngành từ xa (StudyModeKey = 2)
+    SELECT
+        d.id AS SourceApplicationID,
+        CASE
+            WHEN d.Ngaytao IS NOT NULL THEN CONVERT(INT, CONVERT(CHAR(8), d.Ngaytao, 112))
+            WHEN d.Datetao IS NOT NULL THEN CONVERT(INT, CONVERT(CHAR(8), d.Datetao, 112))
+            ELSE 0
+        END AS CreatedDateKey,
+        CAST(LTRIM(RTRIM(d.NganhTuxa)) AS NVARCHAR(50)) AS NganhCode,
+        2 AS StudyModeKey
+    FROM CCETuyensinh.dbo.Dangky d
+    WHERE ISNULL(d.del, 0) = 0
+      AND d.NganhTuxa IS NOT NULL
+      AND LTRIM(RTRIM(CAST(d.NganhTuxa AS NVARCHAR(50)))) NOT IN (N'', N'0')
+)
+SELECT
+    ISNULL(f.ApplicationKey, 0) AS ApplicationKey,
+    ISNULL(n.ProgramKey, 0) AS ProgramKey,
+    r.StudyModeKey,
+    r.SourceApplicationID,
+    r.CreatedDateKey,
+    1 AS ProgramCount
+FROM RawNganh r
+LEFT JOIN DWCK.dbo.FactHoSo f
+    ON f.SourceApplicationID = r.SourceApplicationID
+LEFT JOIN DWCK.dbo.DimNganh n
+    ON CAST(n.ProgramCode AS NVARCHAR(50)) = r.NganhCode;</sql>
     <limit>0</limit>
     <lookup/>
     <execute_each_row>N</execute_each_row>
     <variables_active>N</variables_active>
     <lazy_conversion_active>N</lazy_conversion_active>
     <cached_row_meta_active>N</cached_row_meta_active>
-    <row-meta>
-      <value-meta>
-        <type>Integer</type>
-        <storagetype>normal</storagetype>
-        <name>MaGioiTinh</name>
-        <length>9</length>
-        <precision>0</precision>
-        <origin>Table input</origin>
-        <comments>MaGioiTinh</comments>
-        <conversion_Mask>####0;-####0</conversion_Mask>
-        <decimal_symbol>.</decimal_symbol>
-        <grouping_symbol>,</grouping_symbol>
-        <currency_symbol/>
-        <trim_type>none</trim_type>
-        <case_insensitive>N</case_insensitive>
-        <collator_disabled>Y</collator_disabled>
-        <collator_strength>0</collator_strength>
-        <sort_descending>N</sort_descending>
-        <output_padding>N</output_padding>
-        <date_format_lenient>N</date_format_lenient>
-        <date_format_locale>en_US</date_format_locale>
-        <date_format_timezone>Asia/Saigon</date_format_timezone>
-        <lenient_string_to_number>N</lenient_string_to_number>
-      </value-meta>
-      <value-meta>
-        <type>String</type>
-        <storagetype>normal</storagetype>
-        <name>TenGioiTinh</name>
-        <length>14</length>
-        <precision>-1</precision>
-        <origin>Table input</origin>
-        <comments>TenGioiTinh</comments>
-        <conversion_Mask/>
-        <decimal_symbol>.</decimal_symbol>
-        <grouping_symbol>,</grouping_symbol>
-        <currency_symbol/>
-        <trim_type>none</trim_type>
-        <case_insensitive>N</case_insensitive>
-        <collator_disabled>Y</collator_disabled>
-        <collator_strength>0</collator_strength>
-        <sort_descending>N</sort_descending>
-        <output_padding>N</output_padding>
-        <date_format_lenient>N</date_format_lenient>
-        <date_format_locale>en_US</date_format_locale>
-        <date_format_timezone>Asia/Saigon</date_format_timezone>
-        <lenient_string_to_number>N</lenient_string_to_number>
-      </value-meta>
-    </row-meta>
+    <row-meta/>
     <attributes/>
     <cluster_schema/>
     <remotesteps>
@@ -524,8 +515,8 @@ SELECT 2, N'Nữ';</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>144</xloc>
-      <yloc>256</yloc>
+      <xloc>80</xloc>
+      <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
   </step>
@@ -540,14 +531,14 @@ SELECT 2, N'Nữ';</sql>
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>DB_DW</connection>
-    <schema/>
-    <table>DimGioitinh</table>
+    <connection>DWCK</connection>
+    <schema>dbo</schema>
+    <table>FactHoSoNganh</table>
     <commit>1000</commit>
     <truncate>N</truncate>
     <ignore_errors>N</ignore_errors>
     <use_batch>Y</use_batch>
-    <specify_fields>Y</specify_fields>
+    <specify_fields>N</specify_fields>
     <partitioning_enabled>N</partitioning_enabled>
     <partitioning_field/>
     <partitioning_daily>N</partitioning_daily>
@@ -558,14 +549,6 @@ SELECT 2, N'Nữ';</sql>
     <return_keys>N</return_keys>
     <return_field/>
     <fields>
-      <field>
-        <column_name>MaGioiTinh</column_name>
-        <stream_name>MaGioiTinh</stream_name>
-      </field>
-      <field>
-        <column_name>TenGioiTinh</column_name>
-        <stream_name>TenGioiTinh</stream_name>
-      </field>
     </fields>
     <attributes/>
     <cluster_schema/>
@@ -576,8 +559,8 @@ SELECT 2, N'Nữ';</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>368</xloc>
-      <yloc>352</yloc>
+      <xloc>256</xloc>
+      <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
   </step>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <transformation>
   <info>
-    <name>ELTDimSukienxuly</name>
-    <description/>
+    <name>ETLFactChinhSua</name>
+    <description>ETL load FactChinhSua from CCETuyensinh.dbo.logsua to DWCK.dbo.FactChinhSua</description>
     <extended_description/>
     <trans_version/>
     <trans_type>Normal</trans_type>
     <directory>/</directory>
-    <filename>D:\Datawarehouse\ELTDimSukienxuly.ktr</filename>
+    <filename>file:///D:/workYear3/DW/Huy/ETLFactChinhSua.ktr</filename>
     <parameters>
     </parameters>
     <log>
@@ -427,21 +427,313 @@
     <clusterschemas>
     </clusterschemas>
     <created_user>-</created_user>
-    <created_date>2026/12/18 14:09:26.746</created_date>
+    <created_date>2026/12/20 11:25:00.000</created_date>
     <modified_user>-</modified_user>
-    <modified_date>2026/12/18 14:09:26.746</modified_date>
-    <key_for_session_key/>
+    <modified_date>2026/12/20 11:25:00.000</modified_date>
+    <key_for_session_key>H4sIAAAAAAAA/wMAAAAAAAAAAAA=</key_for_session_key>
     <is_key_private>N</is_key_private>
   </info>
   <notepads>
   </notepads>
+  <connection>
+    <name>DWCK</name>
+    <server>localhost</server>
+    <type>MSSQLNATIVE</type>
+    <access>Native</access>
+    <database>DWCK</database>
+    <port>60585</port>
+    <username/>
+    <password>Encrypted </password>
+    <servername/>
+    <data_tablespace/>
+    <index_tablespace/>
+    <attributes>
+      <attribute>
+        <code>EXTRA_OPTION_MSSQLNATIVE.integratedSecurity</code>
+        <attribute>true</attribute>
+      </attribute>
+      <attribute>
+        <code>EXTRA_OPTION_MSSQLNATIVE.trustServerCertificate</code>
+        <attribute>true</attribute>
+      </attribute>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_LOWERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_UPPERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>IS_CLUSTERED</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>MSSQLUseIntegratedSecurity</code>
+        <attribute>true</attribute>
+      </attribute>
+      <attribute>
+        <code>MSSQL_DOUBLE_DECIMAL_SEPARATOR</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>PORT_NUMBER</code>
+        <attribute>60585</attribute>
+      </attribute>
+      <attribute>
+        <code>PRESERVE_RESERVED_WORD_CASE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>QUOTE_ALL_FIELDS</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_BOOLEAN_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_TIMESTAMP_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>USE_POOLING</code>
+        <attribute>N</attribute>
+      </attribute>
+    </attributes>
+  </connection>
+  <connection>
+    <name>CCETuyensinh</name>
+    <server>localhost</server>
+    <type>MSSQLNATIVE</type>
+    <access>Native</access>
+    <database>CCETuyensinh</database>
+    <port>60585</port>
+    <username/>
+    <password>Encrypted </password>
+    <servername/>
+    <data_tablespace/>
+    <index_tablespace/>
+    <attributes>
+      <attribute>
+        <code>EXTRA_OPTION_MSSQLNATIVE.integratedSecurity</code>
+        <attribute>true</attribute>
+      </attribute>
+      <attribute>
+        <code>EXTRA_OPTION_MSSQLNATIVE.trustServerCertificate</code>
+        <attribute>true</attribute>
+      </attribute>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_LOWERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_UPPERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>IS_CLUSTERED</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>MSSQLUseIntegratedSecurity</code>
+        <attribute>true</attribute>
+      </attribute>
+      <attribute>
+        <code>MSSQL_DOUBLE_DECIMAL_SEPARATOR</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>PORT_NUMBER</code>
+        <attribute>60585</attribute>
+      </attribute>
+      <attribute>
+        <code>PRESERVE_RESERVED_WORD_CASE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>QUOTE_ALL_FIELDS</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_BOOLEAN_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_TIMESTAMP_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>USE_POOLING</code>
+        <attribute>N</attribute>
+      </attribute>
+    </attributes>
+  </connection>
   <order>
     <hop>
-      <from>Table input</from>
+      <from>Lookup DimNhanVien</from>
+      <to>Add sequence</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Add sequence</from>
+      <to>Select values</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Select values</from>
       <to>Table output</to>
       <enabled>Y</enabled>
     </hop>
+    <hop>
+      <from>Table input</from>
+      <to>Lookup FactHoSo</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Lookup FactHoSo</from>
+      <to>Lookup DimNhanVien</to>
+      <enabled>Y</enabled>
+    </hop>
   </order>
+  <step>
+    <name>Add sequence</name>
+    <type>Sequence</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <valuename>EditID</valuename>
+    <use_database>N</use_database>
+    <connection/>
+    <schema/>
+    <seqname>SEQ_</seqname>
+    <use_counter>Y</use_counter>
+    <counter_name/>
+    <start_at>1</start_at>
+    <increment_by>1</increment_by>
+    <max_value>999999999</max_value>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>416</xloc>
+      <yloc>176</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Lookup DimNhanVien</name>
+    <type>DBLookup</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <connection>DWCK</connection>
+    <cache>Y</cache>
+    <cache_load_all>Y</cache_load_all>
+    <cache_size>0</cache_size>
+    <lookup>
+      <schema>dbo</schema>
+      <table>DimNhanVien</table>
+      <orderby/>
+      <fail_on_multiple>N</fail_on_multiple>
+      <eat_row_on_failure>N</eat_row_on_failure>
+      <key>
+        <name>UsrSuaCode</name>
+        <field>UserCode</field>
+        <condition>=</condition>
+        <name2/>
+      </key>
+      <value>
+        <name>EmployeeKey</name>
+        <rename>EmployeeKey</rename>
+        <default>0</default>
+        <type>Integer</type>
+      </value>
+    </lookup>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>272</xloc>
+      <yloc>176</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Select values</name>
+    <type>SelectValues</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <fields>
+      <field>
+        <name>EditID</name>
+      </field>
+      <field>
+        <name>SourceEditID</name>
+      </field>
+      <field>
+        <name>SourceApplicationID</name>
+      </field>
+      <field>
+        <name>ApplicationKey</name>
+      </field>
+      <field>
+        <name>EditDateKey</name>
+      </field>
+      <field>
+        <name>EditTimeKey</name>
+      </field>
+      <field>
+        <name>EmployeeKey</name>
+      </field>
+      <field>
+        <name>EditType</name>
+      </field>
+      <field>
+        <name>EditCount</name>
+      </field>
+      <select_unspecified>N</select_unspecified>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>544</xloc>
+      <yloc>176</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
   <step>
     <name>Table input</name>
     <type>TableInput</type>
@@ -453,30 +745,18 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>DB_Nguon</connection>
-    <sql>SELECT -1 AS MaSuKien, N'UNKNOWN' AS CodeSuKien, N'Không xác định' AS TenSuKien, N'Khác' AS NguonLog
-UNION ALL
-SELECT 1, N'LOGSAVE_DANGKY', N'Cập nhật thông tin đăng ký/trạng thái', N'Logsave'
-UNION ALL
-SELECT 2, N'CMND', N'Sửa số CCCD/CMND', N'logsua'
-UNION ALL
-SELECT 3, N'NS', N'Sửa ngày sinh', N'logsua'
-UNION ALL
-SELECT 4, N'HT', N'Sửa họ tên', N'logsua'
-UNION ALL
-SELECT 5, N'ĐT', N'Sửa đối tượng ưu tiên', N'logsua'
-UNION ALL
-SELECT 6, N'DUT', N'Sửa điểm ưu tiên', N'logsua'
-UNION ALL
-SELECT 7, N'D12', N'Sửa điểm TB lớp 12', N'logsua'
-UNION ALL
-SELECT 8, N'Truong', N'Sửa trường THPT', N'logsua'
-UNION ALL
-SELECT 9, N'NamTN', N'Sửa năm tốt nghiệp', N'logsua'
-UNION ALL
-SELECT 10, N'Huyen', N'Sửa huyện/quận', N'logsua'
-UNION ALL
-SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
+    <connection>CCETuyensinh</connection>
+    <sql>SELECT
+    CAST(l.id AS INT) AS SourceEditID,
+    CAST(l.IDDK AS INT) AS SourceApplicationID,
+    CAST(CASE WHEN l.DatesHethong IS NOT NULL THEN YEAR(l.DatesHethong)*10000 + MONTH(l.DatesHethong)*100 + DAY(l.DatesHethong) ELSE 0 END AS INT) AS EditDateKey,
+    CAST(CASE WHEN l.DatesHethong IS NOT NULL THEN DATEPART(HOUR, l.DatesHethong)*10000 + DATEPART(MINUTE, l.DatesHethong)*100 + DATEPART(SECOND, l.DatesHethong) ELSE -1 END AS INT) AS EditTimeKey,
+    CAST(l.UsrSua AS INT) AS UsrSuaCode,
+    CAST(NULLIF(LTRIM(RTRIM(l.Loai)), N'') AS NVARCHAR(100)) AS EditType,
+    CAST(1 AS INT) AS EditCount
+FROM dbo.logsua l
+WHERE ISNULL(l.del, 0) = 0
+ORDER BY l.id;</sql>
     <limit>0</limit>
     <lookup/>
     <execute_each_row>N</execute_each_row>
@@ -487,11 +767,11 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
       <value-meta>
         <type>Integer</type>
         <storagetype>normal</storagetype>
-        <name>MaSuKien</name>
+        <name>SourceEditID</name>
         <length>9</length>
         <precision>0</precision>
         <origin>Table input</origin>
-        <comments>MaSuKien</comments>
+        <comments>SourceEditID</comments>
         <conversion_Mask>####0;-####0</conversion_Mask>
         <decimal_symbol>.</decimal_symbol>
         <grouping_symbol>,</grouping_symbol>
@@ -504,17 +784,109 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
         <output_padding>N</output_padding>
         <date_format_lenient>N</date_format_lenient>
         <date_format_locale>en_US</date_format_locale>
-        <date_format_timezone>Asia/Saigon</date_format_timezone>
+        <date_format_timezone>Asia/Bangkok</date_format_timezone>
+        <lenient_string_to_number>N</lenient_string_to_number>
+      </value-meta>
+      <value-meta>
+        <type>Integer</type>
+        <storagetype>normal</storagetype>
+        <name>SourceApplicationID</name>
+        <length>9</length>
+        <precision>0</precision>
+        <origin>Table input</origin>
+        <comments>SourceApplicationID</comments>
+        <conversion_Mask>####0;-####0</conversion_Mask>
+        <decimal_symbol>.</decimal_symbol>
+        <grouping_symbol>,</grouping_symbol>
+        <currency_symbol/>
+        <trim_type>none</trim_type>
+        <case_insensitive>N</case_insensitive>
+        <collator_disabled>Y</collator_disabled>
+        <collator_strength>0</collator_strength>
+        <sort_descending>N</sort_descending>
+        <output_padding>N</output_padding>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale>en_US</date_format_locale>
+        <date_format_timezone>Asia/Bangkok</date_format_timezone>
+        <lenient_string_to_number>N</lenient_string_to_number>
+      </value-meta>
+      <value-meta>
+        <type>Integer</type>
+        <storagetype>normal</storagetype>
+        <name>EditDateKey</name>
+        <length>9</length>
+        <precision>0</precision>
+        <origin>Table input</origin>
+        <comments>EditDateKey</comments>
+        <conversion_Mask>####0;-####0</conversion_Mask>
+        <decimal_symbol>.</decimal_symbol>
+        <grouping_symbol>,</grouping_symbol>
+        <currency_symbol/>
+        <trim_type>none</trim_type>
+        <case_insensitive>N</case_insensitive>
+        <collator_disabled>Y</collator_disabled>
+        <collator_strength>0</collator_strength>
+        <sort_descending>N</sort_descending>
+        <output_padding>N</output_padding>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale>en_US</date_format_locale>
+        <date_format_timezone>Asia/Bangkok</date_format_timezone>
+        <lenient_string_to_number>N</lenient_string_to_number>
+      </value-meta>
+      <value-meta>
+        <type>Integer</type>
+        <storagetype>normal</storagetype>
+        <name>EditTimeKey</name>
+        <length>9</length>
+        <precision>0</precision>
+        <origin>Table input</origin>
+        <comments>EditTimeKey</comments>
+        <conversion_Mask>####0;-####0</conversion_Mask>
+        <decimal_symbol>.</decimal_symbol>
+        <grouping_symbol>,</grouping_symbol>
+        <currency_symbol/>
+        <trim_type>none</trim_type>
+        <case_insensitive>N</case_insensitive>
+        <collator_disabled>Y</collator_disabled>
+        <collator_strength>0</collator_strength>
+        <sort_descending>N</sort_descending>
+        <output_padding>N</output_padding>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale>en_US</date_format_locale>
+        <date_format_timezone>Asia/Bangkok</date_format_timezone>
+        <lenient_string_to_number>N</lenient_string_to_number>
+      </value-meta>
+      <value-meta>
+        <type>Integer</type>
+        <storagetype>normal</storagetype>
+        <name>UsrSuaCode</name>
+        <length>9</length>
+        <precision>0</precision>
+        <origin>Table input</origin>
+        <comments>UsrSuaCode</comments>
+        <conversion_Mask>####0;-####0</conversion_Mask>
+        <decimal_symbol>.</decimal_symbol>
+        <grouping_symbol>,</grouping_symbol>
+        <currency_symbol/>
+        <trim_type>none</trim_type>
+        <case_insensitive>N</case_insensitive>
+        <collator_disabled>Y</collator_disabled>
+        <collator_strength>0</collator_strength>
+        <sort_descending>N</sort_descending>
+        <output_padding>N</output_padding>
+        <date_format_lenient>N</date_format_lenient>
+        <date_format_locale>en_US</date_format_locale>
+        <date_format_timezone>Asia/Bangkok</date_format_timezone>
         <lenient_string_to_number>N</lenient_string_to_number>
       </value-meta>
       <value-meta>
         <type>String</type>
         <storagetype>normal</storagetype>
-        <name>CodeSuKien</name>
-        <length>14</length>
+        <name>EditType</name>
+        <length>100</length>
         <precision>-1</precision>
         <origin>Table input</origin>
-        <comments>CodeSuKien</comments>
+        <comments>EditType</comments>
         <conversion_Mask/>
         <decimal_symbol>.</decimal_symbol>
         <grouping_symbol>,</grouping_symbol>
@@ -527,18 +899,18 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
         <output_padding>N</output_padding>
         <date_format_lenient>N</date_format_lenient>
         <date_format_locale>en_US</date_format_locale>
-        <date_format_timezone>Asia/Saigon</date_format_timezone>
+        <date_format_timezone>Asia/Bangkok</date_format_timezone>
         <lenient_string_to_number>N</lenient_string_to_number>
       </value-meta>
       <value-meta>
-        <type>String</type>
+        <type>Integer</type>
         <storagetype>normal</storagetype>
-        <name>TenSuKien</name>
-        <length>37</length>
-        <precision>-1</precision>
+        <name>EditCount</name>
+        <length>9</length>
+        <precision>0</precision>
         <origin>Table input</origin>
-        <comments>TenSuKien</comments>
-        <conversion_Mask/>
+        <comments>EditCount</comments>
+        <conversion_Mask>####0;-####0</conversion_Mask>
         <decimal_symbol>.</decimal_symbol>
         <grouping_symbol>,</grouping_symbol>
         <currency_symbol/>
@@ -550,30 +922,7 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
         <output_padding>N</output_padding>
         <date_format_lenient>N</date_format_lenient>
         <date_format_locale>en_US</date_format_locale>
-        <date_format_timezone>Asia/Saigon</date_format_timezone>
-        <lenient_string_to_number>N</lenient_string_to_number>
-      </value-meta>
-      <value-meta>
-        <type>String</type>
-        <storagetype>normal</storagetype>
-        <name>NguonLog</name>
-        <length>7</length>
-        <precision>-1</precision>
-        <origin>Table input</origin>
-        <comments>NguonLog</comments>
-        <conversion_Mask/>
-        <decimal_symbol>.</decimal_symbol>
-        <grouping_symbol>,</grouping_symbol>
-        <currency_symbol/>
-        <trim_type>none</trim_type>
-        <case_insensitive>N</case_insensitive>
-        <collator_disabled>Y</collator_disabled>
-        <collator_strength>0</collator_strength>
-        <sort_descending>N</sort_descending>
-        <output_padding>N</output_padding>
-        <date_format_lenient>N</date_format_lenient>
-        <date_format_locale>en_US</date_format_locale>
-        <date_format_timezone>Asia/Saigon</date_format_timezone>
+        <date_format_timezone>Asia/Bangkok</date_format_timezone>
         <lenient_string_to_number>N</lenient_string_to_number>
       </value-meta>
     </row-meta>
@@ -586,8 +935,8 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>208</xloc>
-      <yloc>320</yloc>
+      <xloc>48</xloc>
+      <yloc>176</yloc>
       <draw>Y</draw>
     </GUI>
   </step>
@@ -602,11 +951,11 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>DB_DW</connection>
-    <schema/>
-    <table>DimSukienxuly</table>
+    <connection>DWCK</connection>
+    <schema>dbo</schema>
+    <table>FactChinhSua</table>
     <commit>1000</commit>
-    <truncate>N</truncate>
+    <truncate>Y</truncate>
     <ignore_errors>N</ignore_errors>
     <use_batch>Y</use_batch>
     <specify_fields>Y</specify_fields>
@@ -621,20 +970,40 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
     <return_field/>
     <fields>
       <field>
-        <column_name>MaSuKien</column_name>
-        <stream_name>MaSuKien</stream_name>
+        <column_name>EditID</column_name>
+        <stream_name>EditID</stream_name>
       </field>
       <field>
-        <column_name>CodeSuKien</column_name>
-        <stream_name>CodeSuKien</stream_name>
+        <column_name>SourceEditID</column_name>
+        <stream_name>SourceEditID</stream_name>
       </field>
       <field>
-        <column_name>TenSuKien</column_name>
-        <stream_name>TenSuKien</stream_name>
+        <column_name>SourceApplicationID</column_name>
+        <stream_name>SourceApplicationID</stream_name>
       </field>
       <field>
-        <column_name>NguonLog</column_name>
-        <stream_name>NguonLog</stream_name>
+        <column_name>ApplicationKey</column_name>
+        <stream_name>ApplicationKey</stream_name>
+      </field>
+      <field>
+        <column_name>EditDateKey</column_name>
+        <stream_name>EditDateKey</stream_name>
+      </field>
+      <field>
+        <column_name>EditTimeKey</column_name>
+        <stream_name>EditTimeKey</stream_name>
+      </field>
+      <field>
+        <column_name>EmployeeKey</column_name>
+        <stream_name>EmployeeKey</stream_name>
+      </field>
+      <field>
+        <column_name>EditType</column_name>
+        <stream_name>EditType</stream_name>
+      </field>
+      <field>
+        <column_name>EditCount</column_name>
+        <stream_name>EditCount</stream_name>
       </field>
     </fields>
     <attributes/>
@@ -646,8 +1015,56 @@ SELECT 11, N'Tinh', N'Sửa tỉnh/thành phố', N'logsua';</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>448</xloc>
-      <yloc>400</yloc>
+      <xloc>672</xloc>
+      <yloc>176</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Lookup FactHoSo</name>
+    <type>DBLookup</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <connection>DWCK</connection>
+    <cache>N</cache>
+    <cache_load_all>N</cache_load_all>
+    <cache_size>0</cache_size>
+    <lookup>
+      <schema>dbo</schema>
+      <table>FactHoSo</table>
+      <orderby/>
+      <fail_on_multiple>N</fail_on_multiple>
+      <eat_row_on_failure>N</eat_row_on_failure>
+      <key>
+        <name>SourceApplicationID</name>
+        <field>SourceApplicationID</field>
+        <condition>=</condition>
+        <name2/>
+      </key>
+      <value>
+        <name>ApplicationKey</name>
+        <rename>ApplicationKey</rename>
+        <default>0</default>
+        <type>Integer</type>
+      </value>
+    </lookup>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>160</xloc>
+      <yloc>176</yloc>
       <draw>Y</draw>
     </GUI>
   </step>
