@@ -1,0 +1,125 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="e7213dd3-82be-4c78-9064-801f28933ab2" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DWCK_TuyenSinh</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Fact Chinh Sua</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="50031f76-5e5f-4fa5-aeac-49434da65c8c">
+          <ID>Fact Chinh Sua</ID>
+          <Name>Fact Chinh Sua</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="6e555e79-7741-4431-a9cc-b1f6bd073358">
+            <DataSourceViewID>DWCK</DataSourceViewID>
+            <TableID>dbo_FactChinhSua</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Ho So</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="529cd4b8-9446-4778-9bd6-843c13bd1ee1">
+          <ID>Fact Ho So</ID>
+          <Name>Fact Ho So</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="9532b24c-1648-4cca-9c41-00831f14906f">
+            <DataSourceViewID>DWCK</DataSourceViewID>
+            <TableID>dbo_FactHoSo</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Ho So Nganh</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="489d527b-5a7f-4d81-8327-76a40b5426fa">
+          <ID>Fact Ho So Nganh</ID>
+          <Name>Fact Ho So Nganh</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="c5f5048a-14de-47da-ba27-6ca257ef972b">
+            <DataSourceViewID>DWCK</DataSourceViewID>
+            <TableID>dbo_FactHoSoNganh</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Kenh Tuyen Sinh</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="a770a08c-f330-4266-aa1d-98d5949a2279">
+          <ID>Fact Kenh Tuyen Sinh</ID>
+          <Name>Fact Kenh Tuyen Sinh</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="0257027f-ca0e-4060-a4d4-194d85974e0c">
+            <DataSourceViewID>DWCK</DataSourceViewID>
+            <TableID>dbo_FactKenhTuyenSinh</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Lich Su Xu Ly</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="e49693bb-0482-462c-b066-952a48d24a10">
+          <ID>Fact Lich Su Xu Ly</ID>
+          <Name>Fact Lich Su Xu Ly</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="604b0646-9957-4cc6-bbe4-29fbdf6b08bc">
+            <DataSourceViewID>DWCK</DataSourceViewID>
+            <TableID>dbo_FactLichSuXuLy</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Phan Cong Dot Do</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="a91c5534-6c2c-4238-8f8e-c45da7bd6750">
+          <ID>Fact Phan Cong Dot Do</ID>
+          <Name>Fact Phan Cong Dot Do</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="b705ffa8-c9a2-4c7d-add9-2eeb15158af2">
+            <DataSourceViewID>DWCK</DataSourceViewID>
+            <TableID>dbo_FactPhanCongDotDo</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

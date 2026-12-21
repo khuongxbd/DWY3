@@ -1,0 +1,138 @@
+﻿<ConfigurationSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Database>
+    <DataSources>
+      <DataSource>
+        <ID>DWCK</ID>
+        <ConnectionString>Provider=MSOLEDBSQL.1;Data Source=.\SQLEXPRESS;Integrated Security=SSPI;Initial Catalog=DWCK</ConnectionString>
+        <ImpersonationInfo>
+          <ImpersonationMode xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">ImpersonateServiceAccount</ImpersonationMode>
+          <ImpersonationInfoSecurity xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">Unchanged</ImpersonationInfoSecurity>
+        </ImpersonationInfo>
+      </DataSource>
+    </DataSources>
+    <Dimensions>
+      <Dimension>
+        <ID>Dim Nhan Vien</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Date</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Fact Ho So</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Time</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Fact Chinh Sua</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Applicant</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Dan Toc</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Doituong</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Ton Giao</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Gioitinh</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Trinhdo</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Tinh</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Quoc Tich</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Trangthai</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Nganh</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Hinh Thuc Dao Tao</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Kenh Tuyen Sinh</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Su Kien Xu Ly</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Dot Do</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Dot Do Nam</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Co So</ID>
+      </Dimension>
+    </Dimensions>
+    <Cubes>
+      <Cube>
+        <ID>DWCK_TuyenSinh</ID>
+        <MeasureGroups>
+          <MeasureGroup>
+            <ID>Fact Chinh Sua</ID>
+            <Partitions>
+              <Partition>
+                <ID>Fact Chinh Sua</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Fact Ho So</ID>
+            <Partitions>
+              <Partition>
+                <ID>Fact Ho So</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Fact Ho So Nganh</ID>
+            <Partitions>
+              <Partition>
+                <ID>Fact Ho So Nganh</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Fact Kenh Tuyen Sinh</ID>
+            <Partitions>
+              <Partition>
+                <ID>Fact Kenh Tuyen Sinh</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Fact Lich Su Xu Ly</ID>
+            <Partitions>
+              <Partition>
+                <ID>Fact Lich Su Xu Ly</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Fact Phan Cong Dot Do</ID>
+            <Partitions>
+              <Partition>
+                <ID>Fact Phan Cong Dot Do</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+        </MeasureGroups>
+      </Cube>
+    </Cubes>
+    <DataSourceImpersonationInfo>
+      <ImpersonationMode xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">Default</ImpersonationMode>
+      <ImpersonationInfoSecurity xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">Unchanged</ImpersonationInfoSecurity>
+    </DataSourceImpersonationInfo>
+  </Database>
+</ConfigurationSettings>

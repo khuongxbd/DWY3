@@ -1,0 +1,752 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="23d8cca7-b5e9-442a-9407-d3aa785a5da9" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>DWCK</ID>
+  <Name>DWCK</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>DWCK</DataSourceID>
+  <Schema>
+    <xs:schema id="DWCK" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="DWCK" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="266e79d3-21a0-4b5c-a389-8437e3ad63e7">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DimApplicant" msprop:DbTableName="DimApplicant" msprop:FriendlyName="DimApplicant" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="5d20f167-59a0-40d6-9670-d1c79a179a66">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ApplicantKey" msprop:FriendlyName="ApplicantKey" msprop:DbColumnName="ApplicantKey" msprop:design-time-name="6e0affa4-0ea0-47ee-8af6-edf44d05465c" type="xs:int" />
+                  <xs:element name="ApplicantCode" msprop:FriendlyName="ApplicantCode" msprop:DbColumnName="ApplicantCode" msprop:design-time-name="b038ac7b-27f6-43b0-8a3d-f21356f0422f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="64" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimCoSo" msprop:DbTableName="DimCoSo" msprop:FriendlyName="DimCoSo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a4f2b7c8-9aaa-4389-89c6-62dd08a132b4">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FacilityKey" msprop:FriendlyName="FacilityKey" msprop:DbColumnName="FacilityKey" msprop:design-time-name="f788d961-48e1-4f6e-b4da-55ae1337f48a" type="xs:int" />
+                  <xs:element name="FacilityCode" msprop:FriendlyName="FacilityCode" msprop:DbColumnName="FacilityCode" msprop:design-time-name="9e9a4ea8-b148-4de4-85f9-3840fcaebb0a" type="xs:int" minOccurs="0" />
+                  <xs:element name="FacilityName" msprop:FriendlyName="FacilityName" msprop:DbColumnName="FacilityName" msprop:design-time-name="ee38e5a5-cc28-430a-850f-c50dc4f7ef86" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProvinceName" msprop:FriendlyName="ProvinceName" msprop:DbColumnName="ProvinceName" msprop:design-time-name="1d097691-b685-4b42-bbf3-c879f33168b1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProvinceKey" msprop:FriendlyName="ProvinceKey" msprop:DbColumnName="ProvinceKey" msprop:design-time-name="0112cb74-2574-4d94-ad3d-37fa2f6f7c55" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDanToc" msprop:DbTableName="DimDanToc" msprop:FriendlyName="DimDanToc" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="454b2ad9-3c85-4e42-97c3-546663b08c4c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EthnicityKey" msprop:FriendlyName="EthnicityKey" msprop:DbColumnName="EthnicityKey" msprop:design-time-name="46542645-f467-4da5-9336-7d3c36261fae" type="xs:int" />
+                  <xs:element name="EthnicityCode" msprop:FriendlyName="EthnicityCode" msprop:DbColumnName="EthnicityCode" msprop:design-time-name="cd36c62d-d427-4548-bb12-62a653d2ecd0" type="xs:int" minOccurs="0" />
+                  <xs:element name="EthnicityName" msprop:FriendlyName="EthnicityName" msprop:DbColumnName="EthnicityName" msprop:design-time-name="e8a30f6e-b9c3-4079-9269-4fd2b3a0dee1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDate" msprop:DbTableName="DimDate" msprop:FriendlyName="DimDate" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a6b49257-c6bb-4f13-92bb-e6f03199652e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DateKey" msprop:FriendlyName="DateKey" msprop:DbColumnName="DateKey" msprop:design-time-name="3d99f550-27fc-40fe-aa43-ed949b0db84e" type="xs:int" />
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="dcd881a3-f98f-42e4-b486-ec94fdd6c7ae" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="Day" msprop:FriendlyName="Day" msprop:DbColumnName="Day" msprop:design-time-name="096b13c8-0b7b-4d42-88d0-58c78ff3911e" type="xs:int" minOccurs="0" />
+                  <xs:element name="Month" msprop:FriendlyName="Month" msprop:DbColumnName="Month" msprop:design-time-name="84f7f647-8a8b-4c53-a9c2-51a9ee7d7b37" type="xs:int" minOccurs="0" />
+                  <xs:element name="MonthName" msprop:FriendlyName="MonthName" msprop:DbColumnName="MonthName" msprop:design-time-name="8c1b9b1e-ad41-472b-a2bf-940342242cbe" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Quarter" msprop:FriendlyName="Quarter" msprop:DbColumnName="Quarter" msprop:design-time-name="554b2b7a-9962-4be2-a8d3-ef05f8ef20ee" type="xs:int" minOccurs="0" />
+                  <xs:element name="Year" msprop:FriendlyName="Year" msprop:DbColumnName="Year" msprop:design-time-name="568c7d32-86e9-4d2f-bc81-cae7c10c9da5" type="xs:int" minOccurs="0" />
+                  <xs:element name="DayOfWeek" msprop:FriendlyName="DayOfWeek" msprop:DbColumnName="DayOfWeek" msprop:design-time-name="0c295c7b-e034-4d10-a014-d0cb31885b4d" type="xs:int" minOccurs="0" />
+                  <xs:element name="IsWeekend" msprop:FriendlyName="IsWeekend" msprop:DbColumnName="IsWeekend" msprop:design-time-name="f1656e95-b2bb-479c-80f7-dee0d628163e" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDoituong" msprop:DbTableName="DimDoituong" msprop:FriendlyName="DimDoituong" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="39bf717e-6eb3-4342-80c3-99e9208868ba">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ApplicantTypeKey" msprop:FriendlyName="ApplicantTypeKey" msprop:DbColumnName="ApplicantTypeKey" msprop:design-time-name="7ba6cab7-f063-4660-b2b1-308dfc446995" type="xs:int" />
+                  <xs:element name="TypeCode" msprop:FriendlyName="TypeCode" msprop:DbColumnName="TypeCode" msprop:design-time-name="34fabd04-3ff2-4ee0-b72d-3605f5363781" type="xs:int" minOccurs="0" />
+                  <xs:element name="TypeName" msprop:FriendlyName="TypeName" msprop:DbColumnName="TypeName" msprop:design-time-name="3407f1b6-6028-4be7-880f-b12790d3863f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDotDo" msprop:DbTableName="DimDotDo" msprop:FriendlyName="DimDotDo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ccdf8cba-5929-44f2-924d-5a3caa5f5191">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DotDoKey" msprop:FriendlyName="DotDoKey" msprop:DbColumnName="DotDoKey" msprop:design-time-name="68a260f2-4722-4978-a26e-2de7d2780cb9" type="xs:int" />
+                  <xs:element name="DotDoCode" msprop:FriendlyName="DotDoCode" msprop:DbColumnName="DotDoCode" msprop:design-time-name="583d57e5-3726-4f3a-ba16-6c3aa1da3a1a" type="xs:int" minOccurs="0" />
+                  <xs:element name="DotDoName" msprop:FriendlyName="DotDoName" msprop:DbColumnName="DotDoName" msprop:design-time-name="2d70220d-fe7b-4f8e-8820-f707dbef239e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="IsDeleted" msprop:FriendlyName="IsDeleted" msprop:DbColumnName="IsDeleted" msprop:design-time-name="39b68ed3-0fe4-4300-ad6f-dd78d24fa5ce" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimDotDoNam" msprop:DbTableName="DimDotDoNam" msprop:FriendlyName="DimDotDoNam" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="43ed2a4a-5121-4297-bb20-0e8fea6ea1da">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DotDoYearKey" msprop:FriendlyName="DotDoYearKey" msprop:DbColumnName="DotDoYearKey" msprop:design-time-name="84101a11-77f1-44f3-9549-f0b6ac6f5e97" type="xs:int" />
+                  <xs:element name="DotDoYearCode" msprop:FriendlyName="DotDoYearCode" msprop:DbColumnName="DotDoYearCode" msprop:design-time-name="4b623c48-c6b5-4c52-a836-879457fbf350" type="xs:int" minOccurs="0" />
+                  <xs:element name="Year" msprop:FriendlyName="Year" msprop:DbColumnName="Year" msprop:design-time-name="dbb6a2e8-f0fa-4f68-8535-ccd27c23a29b" type="xs:int" minOccurs="0" />
+                  <xs:element name="IsDeleted" msprop:FriendlyName="IsDeleted" msprop:DbColumnName="IsDeleted" msprop:design-time-name="d0896064-5585-4d4e-ac65-8b9ebf66f045" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimGioitinh" msprop:DbTableName="DimGioitinh" msprop:FriendlyName="DimGioitinh" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="9abe3622-4b0d-4cdf-b6a0-353a9a4ed9d0">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="GenderKey" msprop:FriendlyName="GenderKey" msprop:DbColumnName="GenderKey" msprop:design-time-name="0a1fde3b-89e0-4283-8575-20de431d9ba7" type="xs:int" />
+                  <xs:element name="GenderCode" msprop:FriendlyName="GenderCode" msprop:DbColumnName="GenderCode" msprop:design-time-name="0b2550a0-51c8-4dbe-90b7-2392b6c9420d" type="xs:int" minOccurs="0" />
+                  <xs:element name="GenderName" msprop:FriendlyName="GenderName" msprop:DbColumnName="GenderName" msprop:design-time-name="8902ee21-8b6d-4725-a1ee-2f06d2c07816" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimHinhThucDaoTao" msprop:DbTableName="DimHinhThucDaoTao" msprop:FriendlyName="DimHinhThucDaoTao" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a98bd556-e745-427d-8d1d-f0a038d80c31">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="StudyModeKey" msprop:FriendlyName="StudyModeKey" msprop:DbColumnName="StudyModeKey" msprop:design-time-name="381296bd-9d07-4de8-89d5-530fa3195a13" type="xs:int" />
+                  <xs:element name="StudyModeName" msprop:FriendlyName="StudyModeName" msprop:DbColumnName="StudyModeName" msprop:design-time-name="236ea10a-4e73-45c5-937f-bef15bd78a6e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimKenhTuyenSinh" msprop:DbTableName="DimKenhTuyenSinh" msprop:FriendlyName="DimKenhTuyenSinh" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="1cd4a588-f68b-409e-bb46-9b143da100fd">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ChannelKey" msprop:FriendlyName="ChannelKey" msprop:DbColumnName="ChannelKey" msprop:design-time-name="cd67e75f-d6e5-4dcd-a937-84295e4cfad5" type="xs:int" />
+                  <xs:element name="ChannelName" msprop:FriendlyName="ChannelName" msprop:DbColumnName="ChannelName" msprop:design-time-name="51b4ea30-0c92-4818-baa6-133e044b4e1d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ChannelGroup" msprop:FriendlyName="ChannelGroup" msprop:DbColumnName="ChannelGroup" msprop:design-time-name="2b8250fd-c31f-4865-b425-ff08d27e6d04" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SourceColumn" msprop:FriendlyName="SourceColumn" msprop:DbColumnName="SourceColumn" msprop:design-time-name="51878ea5-060d-4ef4-b199-10f4a17c513d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimNganh" msprop:DbTableName="DimNganh" msprop:FriendlyName="DimNganh" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="7602d082-9e34-4a3b-a8d0-8d5f7256c770">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProgramKey" msprop:FriendlyName="ProgramKey" msprop:DbColumnName="ProgramKey" msprop:design-time-name="06be9ae7-1113-459a-a6cc-c3888d074c97" type="xs:int" />
+                  <xs:element name="ProgramCode" msprop:FriendlyName="ProgramCode" msprop:DbColumnName="ProgramCode" msprop:design-time-name="fb642633-1bfe-405a-9aec-195371c3bb9e" type="xs:int" minOccurs="0" />
+                  <xs:element name="ProgramName" msprop:FriendlyName="ProgramName" msprop:DbColumnName="ProgramName" msprop:design-time-name="2c17da66-a5e0-43ac-9d9d-17403dcb0b17" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="300" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProgramNameOnDegree" msprop:FriendlyName="ProgramNameOnDegree" msprop:DbColumnName="ProgramNameOnDegree" msprop:design-time-name="706f95fe-cb1d-4590-9f77-07a95c2ee69b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="300" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProgramNameEnglish" msprop:FriendlyName="ProgramNameEnglish" msprop:DbColumnName="ProgramNameEnglish" msprop:design-time-name="82d6533e-7042-44d2-8bc8-e3144cb066d2" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="500" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProgramTypeCode" msprop:FriendlyName="ProgramTypeCode" msprop:DbColumnName="ProgramTypeCode" msprop:design-time-name="b585918e-0271-43b5-9033-12f7b18b791f" type="xs:int" minOccurs="0" />
+                  <xs:element name="DegreeTypeCode" msprop:FriendlyName="DegreeTypeCode" msprop:DbColumnName="DegreeTypeCode" msprop:design-time-name="b89d4ddc-1560-406f-af9d-ea4caa08d84a" type="xs:int" minOccurs="0" />
+                  <xs:element name="IsDeleted" msprop:FriendlyName="IsDeleted" msprop:DbColumnName="IsDeleted" msprop:design-time-name="b1ff5b0f-4b8e-4eee-aa40-02efccbcef65" type="xs:boolean" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimNhanVien" msprop:DbTableName="DimNhanVien" msprop:FriendlyName="DimNhanVien" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="dd387967-a7f9-4d0f-8c46-3e5e3fa07277">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EmployeeKey" msprop:FriendlyName="EmployeeKey" msprop:DbColumnName="EmployeeKey" msprop:design-time-name="8752d52f-ecf6-423b-a861-d47a4ea14914" type="xs:int" />
+                  <xs:element name="UserCode" msprop:FriendlyName="UserCode" msprop:DbColumnName="UserCode" msprop:design-time-name="83f49172-6531-4dfa-9170-4e0426b7a908" type="xs:int" minOccurs="0" />
+                  <xs:element name="EmployeeName" msprop:FriendlyName="EmployeeName" msprop:DbColumnName="EmployeeName" msprop:design-time-name="0527a738-b6a0-4798-95ff-632484707166" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="300" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DepartmentName" msprop:FriendlyName="DepartmentName" msprop:DbColumnName="DepartmentName" msprop:design-time-name="6161a093-e695-4892-85b3-7e0ba3867c95" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SourceAccount" msprop:FriendlyName="SourceAccount" msprop:DbColumnName="SourceAccount" msprop:design-time-name="14e0004b-c8f0-468e-ad9f-7bc2424fb9d2" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimQuocTich" msprop:DbTableName="DimQuocTich" msprop:FriendlyName="DimQuocTich" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0f11ab8a-ecc3-4956-829e-0125b3b36d1e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="NationalityKey" msprop:FriendlyName="NationalityKey" msprop:DbColumnName="NationalityKey" msprop:design-time-name="a2626dc7-e53e-4f20-9518-bcd26cdded4b" type="xs:int" />
+                  <xs:element name="NationalityCode" msprop:FriendlyName="NationalityCode" msprop:DbColumnName="NationalityCode" msprop:design-time-name="11706e71-81a1-4d60-93da-4f37d091a0c0" type="xs:int" minOccurs="0" />
+                  <xs:element name="NationalityName" msprop:FriendlyName="NationalityName" msprop:DbColumnName="NationalityName" msprop:design-time-name="092a4c3b-eb4f-42fd-a663-fc260dbec8ec" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimSuKienXuLy" msprop:DbTableName="DimSuKienXuLy" msprop:FriendlyName="DimSuKienXuLy" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="f7cb99ff-c93e-4e4f-87d4-0f1dd235d85f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EventKey" msprop:FriendlyName="EventKey" msprop:DbColumnName="EventKey" msprop:design-time-name="fb1ab839-4102-4b6b-b399-f71bf688b0fa" type="xs:int" />
+                  <xs:element name="EventName" msprop:FriendlyName="EventName" msprop:DbColumnName="EventName" msprop:design-time-name="4f3e70b4-96fe-4887-b33b-8659865827a9" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="EventGroup" msprop:FriendlyName="EventGroup" msprop:DbColumnName="EventGroup" msprop:design-time-name="1155ebc3-6eb1-4efa-bed6-f34461606522" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SourceEventName" msprop:FriendlyName="SourceEventName" msprop:DbColumnName="SourceEventName" msprop:design-time-name="c48b667a-8f6b-4b24-8e10-6f97e569d2de" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimTime" msprop:DbTableName="DimTime" msprop:FriendlyName="DimTime" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0cb24099-8cdd-441c-800f-5bd8a5624e20">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TimeKey" msprop:FriendlyName="TimeKey" msprop:DbColumnName="TimeKey" msprop:design-time-name="ea532ed0-08f7-45fc-9015-be4cb41ab481" type="xs:int" />
+                  <xs:element name="Hour" msprop:FriendlyName="Hour" msprop:DbColumnName="Hour" msprop:design-time-name="5b441c45-bda8-4fea-9d5b-297d314c11cf" type="xs:int" minOccurs="0" />
+                  <xs:element name="Minute" msprop:FriendlyName="Minute" msprop:DbColumnName="Minute" msprop:design-time-name="b218587e-4f26-4e95-bc7a-a0c3a3fcaa37" type="xs:int" minOccurs="0" />
+                  <xs:element name="Second" msprop:FriendlyName="Second" msprop:DbColumnName="Second" msprop:design-time-name="74cf8de8-29d4-4d4d-8e79-20a59fbae5d5" type="xs:int" minOccurs="0" />
+                  <xs:element name="TimePeriod" msprop:FriendlyName="TimePeriod" msprop:DbColumnName="TimePeriod" msprop:design-time-name="88a13a4d-8d82-4c93-8537-101a42264492" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimTinh" msprop:DbTableName="DimTinh" msprop:FriendlyName="DimTinh" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a4548315-8c7e-4d70-ae9c-733c88fea538">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProvinceKey" msprop:FriendlyName="ProvinceKey" msprop:DbColumnName="ProvinceKey" msprop:design-time-name="24233fe4-4a1b-449d-8068-99b9801feb97" type="xs:int" />
+                  <xs:element name="ProvinceCode" msprop:FriendlyName="ProvinceCode" msprop:DbColumnName="ProvinceCode" msprop:design-time-name="0906ccce-5328-45d0-8268-f0859d1fe26d" type="xs:int" minOccurs="0" />
+                  <xs:element name="ProvinceName" msprop:FriendlyName="ProvinceName" msprop:DbColumnName="ProvinceName" msprop:design-time-name="750fb739-0e2b-462f-bf4f-6187237b4f86" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="180" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProvinceAdminCode" msprop:FriendlyName="ProvinceAdminCode" msprop:DbColumnName="ProvinceAdminCode" msprop:design-time-name="030ded44-c090-46a4-91ab-bb11b7b231ff" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimTonGiao" msprop:DbTableName="DimTonGiao" msprop:FriendlyName="DimTonGiao" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ae38b070-a15f-4953-b1e9-d9b60bca836b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ReligionKey" msprop:FriendlyName="ReligionKey" msprop:DbColumnName="ReligionKey" msprop:design-time-name="feb7a0f5-3aff-48dd-aa7c-20819b263a6b" type="xs:int" />
+                  <xs:element name="ReligionCode" msprop:FriendlyName="ReligionCode" msprop:DbColumnName="ReligionCode" msprop:design-time-name="3fcad8b5-534b-4f4d-985f-8b36d6928f57" type="xs:int" minOccurs="0" />
+                  <xs:element name="ReligionName" msprop:FriendlyName="ReligionName" msprop:DbColumnName="ReligionName" msprop:design-time-name="d0b9695f-2140-4e9e-8529-98f7f2ac5307" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimTrangthai" msprop:DbTableName="DimTrangthai" msprop:FriendlyName="DimTrangthai" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="e1474296-a780-4812-a24b-c784dde0a91f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="StatusKey" msprop:FriendlyName="StatusKey" msprop:DbColumnName="StatusKey" msprop:design-time-name="41d092ac-3f73-4298-be57-3cb8f7f0e881" type="xs:int" />
+                  <xs:element name="StatusCode" msprop:FriendlyName="StatusCode" msprop:DbColumnName="StatusCode" msprop:design-time-name="881047ef-fc3f-429b-b2e0-da2b26594199" type="xs:int" minOccurs="0" />
+                  <xs:element name="StatusName" msprop:FriendlyName="StatusName" msprop:DbColumnName="StatusName" msprop:design-time-name="6c5e1c16-4efa-4935-bbfd-836a6e52f287" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimTrinhdo" msprop:DbTableName="DimTrinhdo" msprop:FriendlyName="DimTrinhdo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="fa322de9-aec6-49af-9627-0be6bcde4309">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EducationLevelKey" msprop:FriendlyName="EducationLevelKey" msprop:DbColumnName="EducationLevelKey" msprop:design-time-name="760629f8-e6d6-418e-881d-be83e32b35be" type="xs:int" />
+                  <xs:element name="EducationLevelCode" msprop:FriendlyName="EducationLevelCode" msprop:DbColumnName="EducationLevelCode" msprop:design-time-name="a6ee648c-fea7-4694-bc78-d4188b6edaff" type="xs:int" minOccurs="0" />
+                  <xs:element name="EducationLevelName" msprop:FriendlyName="EducationLevelName" msprop:DbColumnName="EducationLevelName" msprop:design-time-name="1f34f720-d026-44d8-9a5f-9888312dc1ae" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactChinhSua" msprop:DbTableName="FactChinhSua" msprop:FriendlyName="FactChinhSua" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="f6862410-7d72-4d54-bb4f-ec72c990a11f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EditID" msprop:FriendlyName="EditID" msprop:DbColumnName="EditID" msprop:design-time-name="5b0e64d5-71ec-4013-8046-966d8ca794ec" type="xs:int" />
+                  <xs:element name="SourceEditID" msprop:FriendlyName="SourceEditID" msprop:DbColumnName="SourceEditID" msprop:design-time-name="b0b5d636-1beb-4689-9768-a8a1714f9641" type="xs:int" minOccurs="0" />
+                  <xs:element name="SourceApplicationID" msprop:FriendlyName="SourceApplicationID" msprop:DbColumnName="SourceApplicationID" msprop:design-time-name="a762e60e-66a7-40b7-b82b-c0e66f85c045" type="xs:int" minOccurs="0" />
+                  <xs:element name="ApplicationKey" msprop:FriendlyName="ApplicationKey" msprop:DbColumnName="ApplicationKey" msprop:design-time-name="29b43e1e-8402-415e-b561-e34cffe40aca" type="xs:int" minOccurs="0" />
+                  <xs:element name="EditDateKey" msprop:FriendlyName="EditDateKey" msprop:DbColumnName="EditDateKey" msprop:design-time-name="4ada6879-c765-41c1-b19c-8d66c597c35b" type="xs:int" minOccurs="0" />
+                  <xs:element name="EditTimeKey" msprop:FriendlyName="EditTimeKey" msprop:DbColumnName="EditTimeKey" msprop:design-time-name="46629243-61a4-4ebf-a220-5940e8f98227" type="xs:int" minOccurs="0" />
+                  <xs:element name="EmployeeKey" msprop:FriendlyName="EmployeeKey" msprop:DbColumnName="EmployeeKey" msprop:design-time-name="b72cdb19-a3d4-4927-856e-3f4380d6d01b" type="xs:int" minOccurs="0" />
+                  <xs:element name="EditType" msprop:FriendlyName="EditType" msprop:DbColumnName="EditType" msprop:design-time-name="672f45b9-68a2-45fc-9889-699869dd9d2d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="EditCount" msprop:FriendlyName="EditCount" msprop:DbColumnName="EditCount" msprop:design-time-name="1feba601-35d3-4e73-96a4-adf2a66a04bc" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactHoSo" msprop:DbTableName="FactHoSo" msprop:FriendlyName="FactHoSo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="45eb89ed-9456-4ef8-b1c8-0a0a8ce77cb5">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ApplicationKey" msprop:FriendlyName="ApplicationKey" msprop:DbColumnName="ApplicationKey" msprop:design-time-name="aca366eb-a36e-4553-b93e-4b034b180cd8" type="xs:int" />
+                  <xs:element name="SourceApplicationID" msprop:FriendlyName="SourceApplicationID" msprop:DbColumnName="SourceApplicationID" msprop:design-time-name="dbe0074e-6e13-481b-932f-d59d21f8666f" type="xs:int" minOccurs="0" />
+                  <xs:element name="ApplicantKey" msprop:FriendlyName="ApplicantKey" msprop:DbColumnName="ApplicantKey" msprop:design-time-name="6ad6478e-aec8-499e-96ea-33bb80170da8" type="xs:int" minOccurs="0" />
+                  <xs:element name="CreatedDateKey" msprop:FriendlyName="CreatedDateKey" msprop:DbColumnName="CreatedDateKey" msprop:design-time-name="21f84ca4-50dd-4989-ae35-fe0b84688a32" type="xs:int" minOccurs="0" />
+                  <xs:element name="SubmitDateKey" msprop:FriendlyName="SubmitDateKey" msprop:DbColumnName="SubmitDateKey" msprop:design-time-name="322a4db5-53c9-493c-9cbc-5474d04ec50a" type="xs:int" minOccurs="0" />
+                  <xs:element name="CurrentStatusKey" msprop:FriendlyName="CurrentStatusKey" msprop:DbColumnName="CurrentStatusKey" msprop:design-time-name="e395ff74-9717-4099-a522-7831a4ecc889" type="xs:int" minOccurs="0" />
+                  <xs:element name="EducationLevelKey" msprop:FriendlyName="EducationLevelKey" msprop:DbColumnName="EducationLevelKey" msprop:design-time-name="4a7915b2-8136-43c7-8078-8ab79f8d1583" type="xs:int" minOccurs="0" />
+                  <xs:element name="GenderKey" msprop:FriendlyName="GenderKey" msprop:DbColumnName="GenderKey" msprop:design-time-name="4a11d455-8018-4190-a9fc-04ce3af669d2" type="xs:int" minOccurs="0" />
+                  <xs:element name="ApplicantTypeKey" msprop:FriendlyName="ApplicantTypeKey" msprop:DbColumnName="ApplicantTypeKey" msprop:design-time-name="aa560e9d-f039-478e-a5a6-c85efded0a39" type="xs:int" minOccurs="0" />
+                  <xs:element name="ProvinceKey" msprop:FriendlyName="ProvinceKey" msprop:DbColumnName="ProvinceKey" msprop:design-time-name="645f0b56-d693-47f5-8d0e-c123907d50cd" type="xs:int" minOccurs="0" />
+                  <xs:element name="NationalityKey" msprop:FriendlyName="NationalityKey" msprop:DbColumnName="NationalityKey" msprop:design-time-name="6531a205-92b7-4316-a616-b1591bf0d995" type="xs:int" minOccurs="0" />
+                  <xs:element name="EthnicityKey" msprop:FriendlyName="EthnicityKey" msprop:DbColumnName="EthnicityKey" msprop:design-time-name="481fb7d1-1c9e-4fdb-b5a2-f3ec368139f5" type="xs:int" minOccurs="0" />
+                  <xs:element name="ReligionKey" msprop:FriendlyName="ReligionKey" msprop:DbColumnName="ReligionKey" msprop:design-time-name="3ddf2dd1-6f57-49e3-8f9b-5037bc0c8a3c" type="xs:int" minOccurs="0" />
+                  <xs:element name="DiemXT" msprop:FriendlyName="DiemXT" msprop:DbColumnName="DiemXT" msprop:design-time-name="77811dc8-84ba-4333-b760-7533f6afcea8" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="DiemTT" msprop:FriendlyName="DiemTT" msprop:DbColumnName="DiemTT" msprop:design-time-name="5a77ce69-5577-4a01-b40c-bf0167f0cd47" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="DTB10" msprop:FriendlyName="DTB10" msprop:DbColumnName="DTB10" msprop:design-time-name="a0945828-990d-4a77-8900-329f186e5022" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="DTB12" msprop:FriendlyName="DTB12" msprop:DbColumnName="DTB12" msprop:design-time-name="13bce691-b8bb-4733-b0a9-68dddc896482" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="DTB4" msprop:FriendlyName="DTB4" msprop:DbColumnName="DTB4" msprop:design-time-name="906f2015-3055-4a39-bf23-b070f6dd650a" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="ApplicationCount" msprop:FriendlyName="ApplicationCount" msprop:DbColumnName="ApplicationCount" msprop:design-time-name="f34ed6b2-d73e-4821-b0c8-7a30251db31a" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactHoSoNganh" msprop:DbTableName="FactHoSoNganh" msprop:FriendlyName="FactHoSoNganh" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="56e1c311-260a-463c-ad04-cecd36fa137c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ApplicationKey" msprop:FriendlyName="ApplicationKey" msprop:DbColumnName="ApplicationKey" msprop:design-time-name="6fd896d7-6704-4f86-b09a-be0f72ecfd25" type="xs:int" />
+                  <xs:element name="ProgramKey" msprop:FriendlyName="ProgramKey" msprop:DbColumnName="ProgramKey" msprop:design-time-name="7dfae717-caed-4356-b6e5-89cbdaf67298" type="xs:int" />
+                  <xs:element name="StudyModeKey" msprop:FriendlyName="StudyModeKey" msprop:DbColumnName="StudyModeKey" msprop:design-time-name="a39dbd20-e6c1-46bb-bf46-9fd4d554a10a" type="xs:int" />
+                  <xs:element name="SourceApplicationID" msprop:FriendlyName="SourceApplicationID" msprop:DbColumnName="SourceApplicationID" msprop:design-time-name="c3964689-e5c3-4614-965e-978ec1aae317" type="xs:int" minOccurs="0" />
+                  <xs:element name="CreatedDateKey" msprop:FriendlyName="CreatedDateKey" msprop:DbColumnName="CreatedDateKey" msprop:design-time-name="ca2ae841-5568-47b7-8a8c-ceb2e4483602" type="xs:int" minOccurs="0" />
+                  <xs:element name="ProgramCount" msprop:FriendlyName="ProgramCount" msprop:DbColumnName="ProgramCount" msprop:design-time-name="04ae33ef-80d8-46ca-93ce-54ae64afd8b8" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactKenhTuyenSinh" msprop:DbTableName="FactKenhTuyenSinh" msprop:FriendlyName="FactKenhTuyenSinh" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="18d537d0-9af1-46f8-9541-af3cf977c357">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ApplicationKey" msprop:FriendlyName="ApplicationKey" msprop:DbColumnName="ApplicationKey" msprop:design-time-name="96ff340b-684f-4da2-9e6d-691770662f96" type="xs:int" />
+                  <xs:element name="ChannelKey" msprop:FriendlyName="ChannelKey" msprop:DbColumnName="ChannelKey" msprop:design-time-name="d6650c6a-7ea7-4f64-919a-fb25a9be929b" type="xs:int" />
+                  <xs:element name="SelectedCount" msprop:FriendlyName="SelectedCount" msprop:DbColumnName="SelectedCount" msprop:design-time-name="f32aaec3-637e-4a1b-ae50-e0fd268ea646" type="xs:int" minOccurs="0" />
+                  <xs:element name="SourceApplicationID" msprop:FriendlyName="SourceApplicationID" msprop:DbColumnName="SourceApplicationID" msprop:design-time-name="370583eb-02e8-49c3-870e-d46c72e01210" type="xs:int" minOccurs="0" />
+                  <xs:element name="CreatedDateKey" msprop:FriendlyName="CreatedDateKey" msprop:DbColumnName="CreatedDateKey" msprop:design-time-name="9368d155-41e1-46d1-ba1a-81c1e951b142" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactLichSuXuLy" msprop:DbTableName="FactLichSuXuLy" msprop:FriendlyName="FactLichSuXuLy" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="490206fb-abe4-4d57-87d3-bbb841997cb9">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EventID" msprop:FriendlyName="EventID" msprop:DbColumnName="EventID" msprop:design-time-name="36b7305d-c892-4655-9396-a33ba9eeb4da" type="xs:int" />
+                  <xs:element name="SourceLogID" msprop:FriendlyName="SourceLogID" msprop:DbColumnName="SourceLogID" msprop:design-time-name="1d0f8ec4-91d9-441a-a348-f5e13c785d6d" type="xs:int" minOccurs="0" />
+                  <xs:element name="SourceApplicationID" msprop:FriendlyName="SourceApplicationID" msprop:DbColumnName="SourceApplicationID" msprop:design-time-name="c79a0856-e79c-4042-8c73-ce1580fe49e1" type="xs:int" minOccurs="0" />
+                  <xs:element name="ApplicationKey" msprop:FriendlyName="ApplicationKey" msprop:DbColumnName="ApplicationKey" msprop:design-time-name="2ce45bbf-615a-41a8-864c-c8dfd935312d" type="xs:int" minOccurs="0" />
+                  <xs:element name="EventDateKey" msprop:FriendlyName="EventDateKey" msprop:DbColumnName="EventDateKey" msprop:design-time-name="cfed4e35-9e41-4f66-a805-c741eec87eed" type="xs:int" minOccurs="0" />
+                  <xs:element name="EventTimeKey" msprop:FriendlyName="EventTimeKey" msprop:DbColumnName="EventTimeKey" msprop:design-time-name="7098c7a7-f943-47e5-8b7f-ba81a18d856e" type="xs:int" minOccurs="0" />
+                  <xs:element name="LogStatusKey" msprop:FriendlyName="LogStatusKey" msprop:DbColumnName="LogStatusKey" msprop:design-time-name="7e1bb91e-850e-4044-9178-d20629f1a130" type="xs:int" minOccurs="0" />
+                  <xs:element name="EventKey" msprop:FriendlyName="EventKey" msprop:DbColumnName="EventKey" msprop:design-time-name="0ba2c774-1243-4c8a-a631-968f55cce7d4" type="xs:int" minOccurs="0" />
+                  <xs:element name="EmployeeKey" msprop:FriendlyName="EmployeeKey" msprop:DbColumnName="EmployeeKey" msprop:design-time-name="57579567-7e60-4906-9db3-f77f54ab8bd8" type="xs:int" minOccurs="0" />
+                  <xs:element name="EventCount" msprop:FriendlyName="EventCount" msprop:DbColumnName="EventCount" msprop:design-time-name="214f0732-e986-4a43-b6e7-a71adc052666" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FactPhanCongDotDo" msprop:DbTableName="FactPhanCongDotDo" msprop:FriendlyName="FactPhanCongDotDo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="3c2c2a7c-3a54-4a4e-ba4b-ced6b14372c9">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="AssignmentID" msprop:FriendlyName="AssignmentID" msprop:DbColumnName="AssignmentID" msprop:design-time-name="0aea4cff-ab5a-400a-a971-77730b146c28" type="xs:int" />
+                  <xs:element name="DotDoKey" msprop:FriendlyName="DotDoKey" msprop:DbColumnName="DotDoKey" msprop:design-time-name="fa29c209-a811-4b84-9880-36483d34581f" type="xs:int" minOccurs="0" />
+                  <xs:element name="DotDoYearKey" msprop:FriendlyName="DotDoYearKey" msprop:DbColumnName="DotDoYearKey" msprop:design-time-name="16bdebc4-2e94-447d-baa9-64cdbc918f68" type="xs:int" minOccurs="0" />
+                  <xs:element name="AssignmentDateKey" msprop:FriendlyName="AssignmentDateKey" msprop:DbColumnName="AssignmentDateKey" msprop:design-time-name="a7871fa5-6c25-49fc-a8c6-ecaba87c67fc" type="xs:int" minOccurs="0" />
+                  <xs:element name="EmployeeKey1" msprop:FriendlyName="EmployeeKey1" msprop:DbColumnName="EmployeeKey1" msprop:design-time-name="db3bc62c-231c-40ca-88e7-89e1c2a96363" type="xs:int" minOccurs="0" />
+                  <xs:element name="EmployeeKey2" msprop:FriendlyName="EmployeeKey2" msprop:DbColumnName="EmployeeKey2" msprop:design-time-name="553aef84-e254-4d39-8727-077b0a6d20cb" type="xs:int" minOccurs="0" />
+                  <xs:element name="AssignmentCount" msprop:FriendlyName="AssignmentCount" msprop:DbColumnName="AssignmentCount" msprop:design-time-name="efa063be-1fbc-47f3-922b-e09755d0a99e" type="xs:int" minOccurs="0" />
+                  <xs:element name="Soluong" msprop:FriendlyName="Soluong" msprop:DbColumnName="Soluong" msprop:design-time-name="eac3ac3d-da12-457b-817e-2974afce99b8" type="xs:int" minOccurs="0" />
+                  <xs:element name="IsDeleted" msprop:FriendlyName="IsDeleted" msprop:DbColumnName="IsDeleted" msprop:design-time-name="cf4e1cb9-9e9a-4922-8b88-183ddc05719a" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimApplicant" />
+          <xs:field xpath="ApplicantKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimCoSo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimCoSo" />
+          <xs:field xpath="FacilityKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDanToc_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDanToc" />
+          <xs:field xpath="EthnicityKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDate_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDate" />
+          <xs:field xpath="DateKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDoituong_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDoituong" />
+          <xs:field xpath="ApplicantTypeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDotDo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDotDo" />
+          <xs:field xpath="DotDoKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimDotDoNam_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimDotDoNam" />
+          <xs:field xpath="DotDoYearKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimGioitinh_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimGioitinh" />
+          <xs:field xpath="GenderKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimHinhThucDaoTao_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimHinhThucDaoTao" />
+          <xs:field xpath="StudyModeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimKenhTuyenSinh_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimKenhTuyenSinh" />
+          <xs:field xpath="ChannelKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimNganh_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimNganh" />
+          <xs:field xpath="ProgramKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimNhanVien_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimNhanVien" />
+          <xs:field xpath="EmployeeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimQuocTich_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimQuocTich" />
+          <xs:field xpath="NationalityKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimSuKienXuLy_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimSuKienXuLy" />
+          <xs:field xpath="EventKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimTime_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimTime" />
+          <xs:field xpath="TimeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimTinh_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimTinh" />
+          <xs:field xpath="ProvinceKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimTonGiao_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimTonGiao" />
+          <xs:field xpath="ReligionKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimTrangthai_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimTrangthai" />
+          <xs:field xpath="StatusKey" />
+        </xs:unique>
+        <xs:unique name="dbo_DimTrinhdo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimTrinhdo" />
+          <xs:field xpath="EducationLevelKey" />
+        </xs:unique>
+        <xs:unique name="dbo_FactChinhSua_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactChinhSua" />
+          <xs:field xpath="EditID" />
+        </xs:unique>
+        <xs:unique name="dbo_FactHoSo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="ApplicationKey" />
+        </xs:unique>
+        <xs:unique name="dbo_FactHoSoNganh_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactHoSoNganh" />
+          <xs:field xpath="ApplicationKey" />
+          <xs:field xpath="ProgramKey" />
+          <xs:field xpath="StudyModeKey" />
+        </xs:unique>
+        <xs:unique name="dbo_FactKenhTuyenSinh_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactKenhTuyenSinh" />
+          <xs:field xpath="ApplicationKey" />
+          <xs:field xpath="ChannelKey" />
+        </xs:unique>
+        <xs:unique name="dbo_FactLichSuXuLy_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactLichSuXuLy" />
+          <xs:field xpath="EventID" />
+        </xs:unique>
+        <xs:unique name="dbo_FactPhanCongDotDo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FactPhanCongDotDo" />
+          <xs:field xpath="AssignmentID" />
+        </xs:unique>
+        <xs:keyref name="FK_FactPhanCongDotDo_Emp2" refer="dbo_DimNhanVien_Constraint1">
+          <xs:selector xpath=".//dbo_FactPhanCongDotDo" />
+          <xs:field xpath="EmployeeKey2" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactPhanCongDotDo_DimDotDoNam" refer="dbo_DimDotDoNam_Constraint1">
+          <xs:selector xpath=".//dbo_FactPhanCongDotDo" />
+          <xs:field xpath="DotDoYearKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactPhanCongDotDo_DimDotDo" refer="dbo_DimDotDo_Constraint1">
+          <xs:selector xpath=".//dbo_FactPhanCongDotDo" />
+          <xs:field xpath="DotDoKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactPhanCongDotDo_AssignmentDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactPhanCongDotDo" />
+          <xs:field xpath="AssignmentDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactPhanCongDotDo_Emp1" refer="dbo_DimNhanVien_Constraint1">
+          <xs:selector xpath=".//dbo_FactPhanCongDotDo" />
+          <xs:field xpath="EmployeeKey1" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactLichSuXuLy_DimNhanVien" refer="dbo_DimNhanVien_Constraint1">
+          <xs:selector xpath=".//dbo_FactLichSuXuLy" />
+          <xs:field xpath="EmployeeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactLichSuXuLy_EventDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactLichSuXuLy" />
+          <xs:field xpath="EventDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactLichSuXuLy_FactHoSo" refer="dbo_FactHoSo_Constraint1">
+          <xs:selector xpath=".//dbo_FactLichSuXuLy" />
+          <xs:field xpath="ApplicationKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactLichSuXuLy_DimSuKienXuLy" refer="dbo_DimSuKienXuLy_Constraint1">
+          <xs:selector xpath=".//dbo_FactLichSuXuLy" />
+          <xs:field xpath="EventKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactLichSuXuLy_DimTrangthai" refer="dbo_DimTrangthai_Constraint1">
+          <xs:selector xpath=".//dbo_FactLichSuXuLy" />
+          <xs:field xpath="LogStatusKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactLichSuXuLy_EventTime" refer="dbo_DimTime_Constraint1">
+          <xs:selector xpath=".//dbo_FactLichSuXuLy" />
+          <xs:field xpath="EventTimeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactKenhTuyenSinh_CreatedDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactKenhTuyenSinh" />
+          <xs:field xpath="CreatedDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactKenhTuyenSinh_FactHoSo" refer="dbo_FactHoSo_Constraint1">
+          <xs:selector xpath=".//dbo_FactKenhTuyenSinh" />
+          <xs:field xpath="ApplicationKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactKenhTuyenSinh_DimKenhTuyenSinh" refer="dbo_DimKenhTuyenSinh_Constraint1">
+          <xs:selector xpath=".//dbo_FactKenhTuyenSinh" />
+          <xs:field xpath="ChannelKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSoNganh_DimHinhThucDaoTao" refer="dbo_DimHinhThucDaoTao_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSoNganh" />
+          <xs:field xpath="StudyModeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSoNganh_CreatedDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSoNganh" />
+          <xs:field xpath="CreatedDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSoNganh_FactHoSo" refer="dbo_FactHoSo_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSoNganh" />
+          <xs:field xpath="ApplicationKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSoNganh_DimNganh" refer="dbo_DimNganh_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSoNganh" />
+          <xs:field xpath="ProgramKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimTrangthai" refer="dbo_DimTrangthai_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="CurrentStatusKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimQuocTich" refer="dbo_DimQuocTich_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="NationalityKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimTinh" refer="dbo_DimTinh_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="ProvinceKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimTrinhdo" refer="dbo_DimTrinhdo_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="EducationLevelKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimGioitinh" refer="dbo_DimGioitinh_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="GenderKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimTonGiao" refer="dbo_DimTonGiao_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="ReligionKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_CreatedDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="CreatedDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_SubmitDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="SubmitDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimDoituong" refer="dbo_DimDoituong_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="ApplicantTypeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimDanToc" refer="dbo_DimDanToc_Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="EthnicityKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactHoSo_DimApplicant" refer="Constraint1">
+          <xs:selector xpath=".//dbo_FactHoSo" />
+          <xs:field xpath="ApplicantKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactChinhSua_EditTime" refer="dbo_DimTime_Constraint1">
+          <xs:selector xpath=".//dbo_FactChinhSua" />
+          <xs:field xpath="EditTimeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactChinhSua_FactHoSo" refer="dbo_FactHoSo_Constraint1">
+          <xs:selector xpath=".//dbo_FactChinhSua" />
+          <xs:field xpath="ApplicationKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactChinhSua_EditDate" refer="dbo_DimDate_Constraint1">
+          <xs:selector xpath=".//dbo_FactChinhSua" />
+          <xs:field xpath="EditDateKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactChinhSua_DimNhanVien" refer="dbo_DimNhanVien_Constraint1">
+          <xs:selector xpath=".//dbo_FactChinhSua" />
+          <xs:field xpath="EmployeeKey" />
+        </xs:keyref>
+        <xs:keyref name="FK_DimCoSo_DimTinh" refer="dbo_DimTinh_Constraint1">
+          <xs:selector xpath=".//dbo_DimCoSo" />
+          <xs:field xpath="ProvinceKey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <DWCK xmlns="" />
+  </Schema>
+</DataSourceView>

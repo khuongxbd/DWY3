@@ -1,0 +1,48 @@
+﻿Changed database context to 'DWCK'.
+sec
+---
+=== CHECK 1: DUPLICATE & UNKNOWN CHECK ON FactHoSo ===
+total_rows_all|unknown_rows|valid_rows|distinct_source_ids|duplicate_source_ids
+--------------|------------|----------|-------------------|--------------------
+32811|1|32810|32810|0
+sec
+---
+=== CHECK 2: MAPPING CurrentStatusKey <-> DimTrangthai ===
+CurrentStatusKey|StatusCode|StatusName|so_ho_so|ty_le_pct|DaNop_Chinh|DaNop_20
+----------------|----------|----------|--------|---------|-----------|--------
+1|0|Chưa nhập liệu|11012|33.56|0|0
+2|1|Hoàn thành nhập liệu|28|.09|0|0
+3|2|Nộp đăng ký Online|2|.01|0|0
+4|5|Chưa xử lý|842|2.57|0|0
+6|15|Đồng ý nộp hồ sơ|11610|35.39|0|0
+7|20|Đã nộp hồ sơ|1917|5.84|1|1
+8|25|Đang kiểm tra|7243|22.08|1|0
+9|27|Mở khóa dò|156|.48|1|0
+sec
+---
+=== CHECK 3: TY LE DaNop THEO NAM TAO HO SO (KIEM TRA RO RI NAM) ===
+CreatedYear|tong_ho_so|so_da_nop|ty_le_da_nop_pct|so_trang_thai_0_chua_nhap_lieu|ty_le_tt0_pct
+-----------|----------|---------|----------------|------------------------------|-------------
+2018|808|492|60.89|127|15.72
+2019|1837|999|54.38|279|15.19
+2020|3690|412|11.17|1456|39.46
+2021|3166|14|.44|1395|44.06
+2022|3744|8|.21|1773|47.36
+2023|4927|19|.39|2240|45.46
+2024|4214|21|.50|2032|48.22
+2025|6249|4170|66.73|1153|18.45
+2026|4175|3181|76.19|557|13.34
+sec
+---
+=== CHECK 4: DO PHU DAC TRUNG TREN FactHoSo THAT (ALL VS LOAI TRANG THAI 0) ===
+subset|n|Gender_pct|Edu_pct|Doituong_pct|Province_pct|QuocTich_pct|TonGiao_pct
+------|-|----------|-------|------------|------------|------------|-----------
+ALL (ApplicationKey > 0)|32810|91.44|94.63|32.93|64.15|19.22|29.23
+EXCLUDING StatusCode=0 (CurrentStatusKey <> 1)|21798|89.99|96.75|40.95|89.10|28.93|37.44
+ONLY StatusCode=0 (CurrentStatusKey = 1)|11012|94.32|90.43|17.05|14.75|.00|12.98
+sec
+---
+=== CHECK 5: DO PHU FactHoSoNganh & FactKenhTuyenSinh ===
+total_hoso|hoso_co_nganh|hoso_co_kenh
+----------|-------------|------------
+32810|32467|21121

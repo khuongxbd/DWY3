@@ -1,0 +1,152 @@
+﻿FeatureRaw,FeatureLabel,Importance
+CoKenh,CoKenh,0.14510696587397423
+SoKenh,SoKenh,0.12904650410497742
+CoHinhThuc,CoHinhThuc,0.10217022635117115
+SoHinhThuc,SoHinhThuc,0.08642846470729137
+TongSoKenh,TongSoKenh,0.08623033888844452
+SoNganhDangKy,SoNganhDangKy,0.06674700334317665
+StudyModeCombo_3,StudyModeCombo: Cả Trực tuyến & Từ xa,0.05326630787857937
+GenderKey_0,GenderKey: Không xác định,0.04420953627719539
+HasTuXa,HasTuXa,0.03760650974154998
+StudyModeCombo_1,StudyModeCombo: Chỉ Trực tuyến,0.034772436731345606
+ProvinceKey_0,ProvinceKey: Không xác định,0.032372360558164975
+PrimaryProgramKey_49,PrimaryProgramKey: Ngôn ngữ Anh (văn bằng 2),0.025091893500193415
+EducationLevelKey_3,EducationLevelKey: Đã tốt nghiệp Đại học,0.019990098755468186
+EducationLevelKey_5,EducationLevelKey: Đã tốt nghiệp Sau đại học,0.01629319818762155
+GenderKey_3,GenderKey: Nữ,0.010926543252232522
+EducationLevelKey_1,EducationLevelKey: Tốt nghiệp THPT,0.00986817607018766
+GenderKey_2,GenderKey: Nam,0.008636257133399623
+PrimaryProgramKey_11,PrimaryProgramKey: Ngôn ngữ Anh,0.006545082967238495
+PrimaryProgramKey_8,PrimaryProgramKey: Quản trị kinh doanh TX,0.006168877104596046
+PrimaryProgramKey_13,PrimaryProgramKey: Luật (Bằng 2),0.004965534478024476
+PrimaryProgramKey_10,PrimaryProgramKey: Ngôn ngữ Anh,0.004891716201902519
+HasTrucTuyen,HasTrucTuyen,0.004141992742148666
+PrimaryProgramKey_12,PrimaryProgramKey: Luật,0.00394236818624688
+EducationLevelKey_0,EducationLevelKey: Không xác định,0.0035546407876633533
+StudyModeCombo_2,StudyModeCombo: Chỉ Từ xa,0.002647373592812136
+CreatedQuarter_1,CreatedQuarter_1,0.002519849012999069
+CreatedMonth_8,CreatedMonth_8,0.002500467898802957
+CreatedMonth_10,CreatedMonth_10,0.002397152320766631
+CreatedQuarter_4,CreatedQuarter_4,0.002314842360200117
+PrimaryProgramKey_6,PrimaryProgramKey: Kế toán,0.00226469714990849
+CreatedQuarter_3,CreatedQuarter_3,0.0021060244012797045
+CreatedQuarter_2,CreatedQuarter_2,0.0019640652885480328
+EducationLevelKey_4,EducationLevelKey: Đang theo học Cao học,0.001901861081491844
+CreatedMonth_5,CreatedMonth_5,0.0015482117419144984
+CreatedMonth_9,CreatedMonth_9,0.001499468860576439
+ProvinceKey_4,ProvinceKey: Thành phố Đà Nẵng,0.0014530370847656944
+ProvinceKey_33,ProvinceKey: Tỉnh Quảng Nam,0.0013998624453568148
+CreatedMonth_1,CreatedMonth_1,0.0012858909940630739
+CreatedMonth_3,CreatedMonth_3,0.001187548465158089
+PrimaryProgramKey_23,PrimaryProgramKey: Kế toán (Bằng 2),0.0011791703205092441
+ProvinceKey_2,ProvinceKey: Thành phố Hồ Chí Minh,0.0011031878498956775
+CreatedMonth_12,CreatedMonth_12,0.0011029272258676315
+CreatedMonth_2,CreatedMonth_2,0.0010259021188369943
+PrimaryProgramKey_33,PrimaryProgramKey: Ngôn ngữ Anh (văn bằng 2) 2024,0.0010079031373176179
+EducationLevelKey_8,EducationLevelKey: Đã tốt nghiệp cao đẳng,0.0009893839149389158
+ProvinceKey_34,ProvinceKey: Tỉnh Quảng Ngãi,0.0009353745378153049
+CreatedMonth_6,CreatedMonth_6,0.0008960270129487038
+PrimaryProgramKey_7,PrimaryProgramKey: Kế toán (từ TC lên ĐH),0.0008677256172166932
+CreatedMonth_4,CreatedMonth_4,0.0008523939596677753
+CreatedMonth_7,CreatedMonth_7,0.0008497422061649791
+PrimaryProgramKey_31,PrimaryProgramKey: Luật (văn bằng 2) 2024,0.00084019908477139
+PrimaryProgramKey_18,PrimaryProgramKey: Quản lý nhà nước,0.0008309842003055325
+CreatedMonth_11,CreatedMonth_11,0.0007608232399240274
+ProvinceKey_55,ProvinceKey: Tỉnh Bến Tre,0.0007242941999743836
+PrimaryProgramKey_22,PrimaryProgramKey: Kế toán (ĐH khối ngành Kinh tế),0.0007233663651106431
+PrimaryProgramKey_20,PrimaryProgramKey: Quản lý nhà nước (Bằng 2),0.0006510454422615819
+PrimaryProgramKey_41,PrimaryProgramKey: Kế toán (từ CD lên ĐH) 2024,0.0005955903694219213
+ProvinceKey_36,ProvinceKey: Tỉnh Bình Định,0.0005665450980011781
+PrimaryProgramKey_32,PrimaryProgramKey: Ngôn ngữ Anh 2024,0.0004909062223013195
+PrimaryProgramKey_9,PrimaryProgramKey: Kế toán TX,0.0004780106634940009
+PrimaryProgramKey_37,PrimaryProgramKey: Quản lý nhà nước (văn bằng 2) 2024,0.000416049922169802
+EducationLevelKey_9,EducationLevelKey: Tốt nghiệp THCN,0.0003948516878146699
+ProvinceKey_49,ProvinceKey: Tỉnh Đồng Tháp,0.0003756274372044089
+ProvinceKey_37,ProvinceKey: Tỉnh Gia Lai,0.0003668122872491356
+EducationLevelKey_2,EducationLevelKey: Đang học Đại học hoặc Cao đẳng,0.00033927290508748077
+ProvinceKey_40,ProvinceKey: Tỉnh Khánh Hòa,0.0003264653969757937
+PrimaryProgramKey_43,PrimaryProgramKey: Quản trị kinh doanh (từ CĐ lên ĐH) 2024,0.000306822996740708
+ProvinceKey_30,ProvinceKey: Tỉnh Quảng Bình,0.0003038843613726161
+ProvinceKey_29,ProvinceKey: Tỉnh Hà Tĩnh,0.00030349304848526474
+PrimaryProgramKey_19,PrimaryProgramKey: Quản trị kinh doanh,0.00029992186014686777
+ProvinceKey_43,ProvinceKey: Tỉnh Bình Dương,0.00027433804131130046
+ProvinceKey_32,ProvinceKey: Tỉnh Thừa Thiên Huế,0.00026598802233424675
+ProvinceKey_47,ProvinceKey: Tỉnh Đồng Nai,0.00026352063642909475
+ProvinceKey_39,ProvinceKey: Tỉnh Đắk Lắk,0.00023202823172293233
+PrimaryProgramKey_34,PrimaryProgramKey: Luật 2024,0.00022728011552352383
+ProvinceKey_52,ProvinceKey: Tỉnh Tiền Giang,0.00022669660188580056
+ProvinceKey_18,ProvinceKey: Tỉnh Bắc Giang,0.0002182258307546192
+PrimaryProgramKey_21,PrimaryProgramKey: Học thử,0.0002164789311487016
+ProvinceKey_13,ProvinceKey: Tỉnh Yên Bái,0.000215753123339087
+ProvinceKey_31,ProvinceKey: Tỉnh Quảng Trị,0.0002156315491374654
+PrimaryProgramKey_40,PrimaryProgramKey: Kế toán (từ TC lên ĐH) 2024,0.0002122574803870229
+ProvinceKey_28,ProvinceKey: Tỉnh Nghệ An,0.00020946057785817151
+ProvinceKey_38,ProvinceKey: Tỉnh Phú Yên,0.00020842745594789922
+ProvinceKey_3,ProvinceKey: Thành phố Hải Phòng,0.00020805452637533497
+ProvinceKey_27,ProvinceKey: Tỉnh Thanh Hóa,0.00019933722085761988
+ProvinceKey_41,ProvinceKey: Tỉnh Lâm Đồng,0.0001909000787575396
+ProvinceKey_35,ProvinceKey: Tỉnh Kon Tum,0.00017840268923702388
+PrimaryProgramKey_25,"PrimaryProgramKey: Kế toán (Bằng 2, từ CĐ lên ĐH, ĐH CN Kinh tế)TX",0.00016537811725712799
+ProvinceKey_12,ProvinceKey: Tỉnh Thái Nguyên,0.00016338509112131437
+ProvinceKey_64,ProvinceKey: Thành phố Hà Nội,0.00015356774865376264
+PrimaryProgramKey_35,PrimaryProgramKey: Kế toán (văn bằng 2) 2024,0.0001478041285604804
+ProvinceKey_46,ProvinceKey: Tỉnh Bình Thuận,0.00014693358897567387
+PrimaryProgramKey_42,PrimaryProgramKey: Quản trị kinh doanh (văn bằng 2) 2024,0.00012146956420552945
+ProvinceKey_25,ProvinceKey: Tỉnh Thái Bình,0.00011915273210625056
+ProvinceKey_7,ProvinceKey: Tỉnh Lai Châu,0.0001159547384818078
+ProvinceKey_20,ProvinceKey: Tỉnh Hải Dương,0.0001149539130854822
+ProvinceKey_42,ProvinceKey: Tỉnh Bình Phước,0.00010870842290434363
+ProvinceKey_44,ProvinceKey: Tỉnh Ninh Thuận,0.00010520333375599688
+ProvinceKey_60,ProvinceKey: Tỉnh Cà Mau,8.947109336398631e-05
+ProvinceKey_26,ProvinceKey: Tỉnh Ninh Bình,8.938423855195848e-05
+ProvinceKey_56,ProvinceKey: Tỉnh Vĩnh Long,8.914844133767785e-05
+ProvinceKey_24,ProvinceKey: Tỉnh Nam Định,8.673082746586265e-05
+ProvinceKey_48,ProvinceKey: Tỉnh Long An,8.638287801917452e-05
+ProvinceKey_53,ProvinceKey: Tỉnh Kiên Giang,8.378594826578036e-05
+PrimaryProgramKey_53,PrimaryProgramKey: Quản lý nhà nước (từ CĐ lên ĐH) 2024,8.276057499657402e-05
+ProvinceKey_54,ProvinceKey: Tỉnh Cần Thơ,8.177035330660089e-05
+PrimaryProgramKey_28,PrimaryProgramKey: Luật TX,7.681151537342557e-05
+ProvinceKey_19,ProvinceKey: Tỉnh Bắc Ninh,7.608452648348612e-05
+PrimaryProgramKey_24,"PrimaryProgramKey: Kế toán (Bằng 2, ĐH chuyên ngành khác)TX",7.432557885170835e-05
+PrimaryProgramKey_47,PrimaryProgramKey: Thương mại điện tử (từ CĐ lên ĐH),7.37446266191784e-05
+ProvinceKey_21,ProvinceKey: Tỉnh Hưng Yên,6.461882208432645e-05
+ProvinceKey_45,ProvinceKey: Tỉnh Tây Ninh,6.269090938136405e-05
+ProvinceKey_23,ProvinceKey: Tỉnh Hà Nam,5.397121736221271e-05
+PrimaryProgramKey_26,PrimaryProgramKey: Quản lý nhà nước TX,4.989383898035622e-05
+PrimaryProgramKey_27,PrimaryProgramKey: Quản lý nhà nước (Bằng 2) TX,4.984950709154482e-05
+ProvinceKey_57,ProvinceKey: Tỉnh Trà Vinh,4.9125925826566576e-05
+PrimaryProgramKey_45,PrimaryProgramKey: Thương mại điện tử,4.845519558456375e-05
+PrimaryProgramKey_36,PrimaryProgramKey: Kế toán 2024,4.698417921286981e-05
+PrimaryProgramKey_39,PrimaryProgramKey: Quản trị kinh doanh 2024,4.523805471054873e-05
+ProvinceKey_10,ProvinceKey: Tỉnh Lạng Sơn,4.278592123660952e-05
+ProvinceKey_17,ProvinceKey: Tỉnh Quảng Ninh,4.080251897620131e-05
+PrimaryProgramKey_50,PrimaryProgramKey: Luật (từ CD lên ĐH) 2024,4.0328082624185885e-05
+ProvinceKey_50,ProvinceKey: Tỉnh An Giang,3.881730524415161e-05
+PrimaryProgramKey_29,PrimaryProgramKey: Luật,3.817215878894374e-05
+ProvinceKey_58,ProvinceKey: Tỉnh Sóc Trăng,3.264270348377942e-05
+PrimaryProgramKey_0,PrimaryProgramKey: Không xác định,2.8163926538871906e-05
+ProvinceKey_62,ProvinceKey: Tỉnh Đắk Nông,2.7324654567288292e-05
+StudyModeCombo_0,StudyModeCombo: Chưa chọn,2.4534392922622213e-05
+ProvinceKey_59,ProvinceKey: Tỉnh Bạc Liêu,1.612147732926679e-05
+EducationLevelKey_7,EducationLevelKey: Giáo sư,1.435428020659154e-05
+PrimaryProgramKey_44,PrimaryProgramKey: Quản trị kinh doanh (từ TC lên ĐH) 2024,1.1924854614251094e-05
+ProvinceKey_22,ProvinceKey: Tỉnh Hòa Bình,1.0375800316435198e-05
+ProvinceKey_9,ProvinceKey: Tỉnh Tuyên Quang,1.0241227801752285e-05
+ProvinceKey_16,ProvinceKey: Tỉnh Vĩnh Phúc,8.70850410897017e-06
+ProvinceKey_63,ProvinceKey: Tỉnh Hậu Giang,8.526157005500055e-06
+PrimaryProgramKey_48,PrimaryProgramKey: Thương mại điện tử ( VB2),8.268091315450616e-06
+ProvinceKey_15,ProvinceKey: Tỉnh Phú Thọ,7.986114134665738e-06
+ProvinceKey_14,ProvinceKey: Tỉnh Sơn La,6.985774512793708e-06
+PrimaryProgramKey_30,PrimaryProgramKey: Kế toán (CĐ chuyên ngành Kế toán),5.451958142877639e-06
+PrimaryProgramKey_51,PrimaryProgramKey: Luật (từ TC lên ĐH) 2024,4.759927814846198e-06
+ProvinceKey_8,ProvinceKey: Tỉnh Lào Cai,4.3129183855704385e-06
+ProvinceKey_6,ProvinceKey: Tỉnh Cao Bằng,3.7406805456296187e-06
+PrimaryProgramKey_46,PrimaryProgramKey: Thương mại điện tử (từ TC lên ĐH),2.498842883208806e-06
+EducationLevelKey_6,EducationLevelKey: Phó giáo sư,2.2030806183621887e-06
+PrimaryProgramKey_52,PrimaryProgramKey: Quản lý nhà nước (từ TC lên ĐH) 2024,2.197759267482698e-06
+PrimaryProgramKey_38,PrimaryProgramKey: Quản lý nhà nước 2024,1.49400555013336e-06
+GenderKey_1,GenderKey: -,1.338797658090751e-06
+ProvinceKey_5,ProvinceKey: Tỉnh Hà Giang,3.2555216092836087e-07
+ProvinceKey_61,ProvinceKey: Tỉnh Điện Biên,2.978685373538631e-10
+ProvinceKey_11,ProvinceKey: Tỉnh Bắc Cạn,2.76961229974866e-10
+ProvinceKey_65,ProvinceKey: Nước ngoài,0.0

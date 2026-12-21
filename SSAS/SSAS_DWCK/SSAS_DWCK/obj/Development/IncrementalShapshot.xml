@@ -1,0 +1,201 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>SSAS_DWCK</Database>
+    <Server>localhost</Server>
+    <ConnectionString>Data Source=localhost;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>O512365YWKxaG5WMZGGaH7g2T2g=12/20/2026 10:20:45 PM12/20/2026 10:20:45 PM</TimeStamp>
+        <ID>
+          <String>DWCK</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>NzGCUoecGaa8mHvh+XmQMx6xsxQ=12/20/2026 10:37:08 PM12/20/2026 10:36:29 PM</TimeStamp>
+        <ID>
+          <String>DWCK</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>ihXGION0YjfXCuEClQp1ZTeVJ1M=12/20/2026 10:47:30 PM12/20/2026 10:43:03 PM</TimeStamp>
+        <ID>
+          <String>Dim Nhan Vien</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>EfC0DHlsgSC2A6cp2nqz5PHzYV0=12/20/2026 10:43:05 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>eJMTKLywwa5LyRn8Efmz4Xc1P5I=12/20/2026 10:43:05 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Fact Ho So</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>gmQZH8oXW9SPIw4OkJTSL9SoHeI=12/20/2026 10:43:05 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Time</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>i/4nyOnrzsrBabGnbQHiwABXa2Y=12/20/2026 10:43:05 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Fact Chinh Sua</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>YTcRuUN6MJFHZ+8mIiS6IHI9NxM=12/20/2026 10:43:05 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Applicant</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>9CaxZKvPzHU7bo7MP0H5O+awEdE=12/20/2026 10:48:41 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Dan Toc</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>k25XxC7qthLPtctgGCabORYz2Tc=12/20/2026 10:48:53 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Doituong</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>mkKYT7831UdH+I74gYqtSqOwJKk=12/20/2026 10:49:03 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Ton Giao</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>SdHUyp/ZFJgKS90UYfeTDgGrimg=12/20/2026 10:49:15 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Gioitinh</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>QX0Tp95ByOAAWbsbHcMss87hkng=12/20/2026 10:49:25 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Trinhdo</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>g9dxJS+2kUXWW5/q4Kr1hZ4wue8=12/20/2026 10:51:52 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Tinh</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>tOqpV3AGO/isQYicthxWiTRWZMk=12/20/2026 10:52:03 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Quoc Tich</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>zojDmz6sen2+uix0LpITq0lbrf8=12/20/2026 10:52:10 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Trangthai</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>nLFHCF+ivN8tZX0sIEtl9Jb/OGI=12/20/2026 10:53:25 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Nganh</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>dwyGZ65SD+T34rrUbh1ZzUl4B5A=12/20/2026 10:54:27 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Hinh Thuc Dao Tao</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>NLTkL3A9pI2z/th+nDGtKQ+rs4k=12/20/2026 10:54:27 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Kenh Tuyen Sinh</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>z7L51qDYXKqgdZGe9Lxz6MCbY8c=12/20/2026 10:54:27 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Su Kien Xu Ly</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>2459G7h0kwDc0iowfyFS0zroEI8=12/20/2026 10:54:29 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Dot Do</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>INnaDByauUBXhGGGdOpt330M+wQ=12/20/2026 10:54:27 PM12/20/2026 10:43:04 PM</TimeStamp>
+        <ID>
+          <String>Dim Dot Do Nam</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>ODUvCzBwujELZ72pJkSmeTV8t2s=12/21/2026 1:21:46 PM12/21/2026 1:20:23 PM</TimeStamp>
+        <ID>
+          <String>Dim Co So</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>kKfFmUoa/4HcVdYVXI8BaxMBoLI=12/21/2026 1:26:12 PM12/20/2026 10:43:03 PMBpn3K6GboYVg+of0Ze35iyM6qZ8=12/20/2026 10:43:04 PM12/20/2026 10:43:03 PM</TimeStamp>
+        <ID>
+          <String>DWCK_TuyenSinh</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>HlPQ8nEF3yhRXjd7/U5kIx0eYMg=12/20/2026 10:15:19 PM12/20/2026 10:15:18 PM</TimeStamp>
+      <ID>
+        <String>SSAS_DWCK</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-12-21T06:26:19.963333Z</LastDeployed>
+</DeploymentSnapshot>

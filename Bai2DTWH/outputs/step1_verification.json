@@ -1,0 +1,221 @@
+{
+  "counts": {
+    "TongHoSo": 32811,
+    "TongDong_FactKenh": 50285,
+    "SoHoSo_CoItNhat1Kenh": 21121,
+    "TyLeCoKenh_PhanTram": 64
+  },
+  "duplicates": {
+    "FactHoSo_dup_ApplicationKey": 0,
+    "FactKenh_dup_App_Channel": 0,
+    "FactHoSoNganh_dup_App_Prog_Mode": 0
+  },
+  "coverage_by_year": [
+    {
+      "Nam": 0.0,
+      "TongHoSo": 1.0,
+      "SoHoSoCoKenh": 0.0,
+      "SoHoSoThieuKenh": 1.0,
+      "TyLeCoKenh_PhanTram": 0.0
+    },
+    {
+      "Nam": 2018.0,
+      "TongHoSo": 808.0,
+      "SoHoSoCoKenh": 468.0,
+      "SoHoSoThieuKenh": 340.0,
+      "TyLeCoKenh_PhanTram": 57.92
+    },
+    {
+      "Nam": 2019.0,
+      "TongHoSo": 1837.0,
+      "SoHoSoCoKenh": 1081.0,
+      "SoHoSoThieuKenh": 756.0,
+      "TyLeCoKenh_PhanTram": 58.85
+    },
+    {
+      "Nam": 2020.0,
+      "TongHoSo": 3690.0,
+      "SoHoSoCoKenh": 3088.0,
+      "SoHoSoThieuKenh": 602.0,
+      "TyLeCoKenh_PhanTram": 83.69
+    },
+    {
+      "Nam": 2021.0,
+      "TongHoSo": 3166.0,
+      "SoHoSoCoKenh": 2837.0,
+      "SoHoSoThieuKenh": 329.0,
+      "TyLeCoKenh_PhanTram": 89.61
+    },
+    {
+      "Nam": 2022.0,
+      "TongHoSo": 3744.0,
+      "SoHoSoCoKenh": 3370.0,
+      "SoHoSoThieuKenh": 374.0,
+      "TyLeCoKenh_PhanTram": 90.01
+    },
+    {
+      "Nam": 2023.0,
+      "TongHoSo": 4927.0,
+      "SoHoSoCoKenh": 4425.0,
+      "SoHoSoThieuKenh": 502.0,
+      "TyLeCoKenh_PhanTram": 89.81
+    },
+    {
+      "Nam": 2024.0,
+      "TongHoSo": 4214.0,
+      "SoHoSoCoKenh": 3734.0,
+      "SoHoSoThieuKenh": 480.0,
+      "TyLeCoKenh_PhanTram": 88.61
+    },
+    {
+      "Nam": 2025.0,
+      "TongHoSo": 6249.0,
+      "SoHoSoCoKenh": 1398.0,
+      "SoHoSoThieuKenh": 4851.0,
+      "TyLeCoKenh_PhanTram": 22.37
+    },
+    {
+      "Nam": 2026.0,
+      "TongHoSo": 4175.0,
+      "SoHoSoCoKenh": 720.0,
+      "SoHoSoThieuKenh": 3455.0,
+      "TyLeCoKenh_PhanTram": 17.25
+    }
+  ],
+  "crosscheck_dangky": [
+    {
+      "Nam": 0,
+      "TongThieuTrongFactKenh": 1,
+      "KhongTimThayTrongDangky": 1,
+      "TatCaCotKenhLaNULL": 0,
+      "KhongChon_GiaTri0HoacFalse": 0,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2018,
+      "TongThieuTrongFactKenh": 340,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 2,
+      "KhongChon_GiaTri0HoacFalse": 338,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2019,
+      "TongThieuTrongFactKenh": 756,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 0,
+      "KhongChon_GiaTri0HoacFalse": 756,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2020,
+      "TongThieuTrongFactKenh": 602,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 0,
+      "KhongChon_GiaTri0HoacFalse": 602,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2021,
+      "TongThieuTrongFactKenh": 329,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 0,
+      "KhongChon_GiaTri0HoacFalse": 329,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2022,
+      "TongThieuTrongFactKenh": 374,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 0,
+      "KhongChon_GiaTri0HoacFalse": 374,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2023,
+      "TongThieuTrongFactKenh": 502,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 0,
+      "KhongChon_GiaTri0HoacFalse": 502,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2024,
+      "TongThieuTrongFactKenh": 480,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 7,
+      "KhongChon_GiaTri0HoacFalse": 473,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2025,
+      "TongThieuTrongFactKenh": 4851,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 4674,
+      "KhongChon_GiaTri0HoacFalse": 177,
+      "CoGiaTri1NhungThieuETL": 0
+    },
+    {
+      "Nam": 2026,
+      "TongThieuTrongFactKenh": 3455,
+      "KhongTimThayTrongDangky": 0,
+      "TatCaCotKenhLaNULL": 3407,
+      "KhongChon_GiaTri0HoacFalse": 48,
+      "CoGiaTri1NhungThieuETL": 0
+    }
+  ],
+  "exports": {
+    "fact_hoso.csv": {
+      "rows": 32811,
+      "cols": [
+        "ApplicationKey",
+        "CreatedDateKey",
+        "GenderKey",
+        "EducationLevelKey",
+        "ApplicantTypeKey",
+        "ProvinceKey",
+        "NationalityKey",
+        "ReligionKey"
+      ]
+    },
+    "fact_kenh.csv": {
+      "rows": 50285,
+      "cols": [
+        "ApplicationKey",
+        "ChannelKey"
+      ]
+    },
+    "dim_kenh.csv": {
+      "rows": 21,
+      "cols": [
+        "ChannelKey",
+        "ChannelName",
+        "ChannelGroup",
+        "SourceColumn"
+      ]
+    },
+    "fact_hoso_nganh.csv": {
+      "rows": 45125,
+      "cols": [
+        "ApplicationKey",
+        "ProgramKey",
+        "StudyModeKey"
+      ]
+    },
+    "dim_tinh.csv": {
+      "rows": 66,
+      "cols": [
+        "ProvinceKey",
+        "ProvinceName"
+      ]
+    },
+    "dim_nganh.csv": {
+      "rows": 54,
+      "cols": [
+        "ProgramKey",
+        "ProgramCode",
+        "ProgramName"
+      ]
+    }
+  }
+}

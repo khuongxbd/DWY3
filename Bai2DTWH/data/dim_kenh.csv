@@ -1,0 +1,22 @@
+ChannelKey,ChannelName,ChannelGroup,SourceColumn
+0,Không xác định,Không xác định,
+1,Đơn vị liên kết,Kenh,KenhDVLienket
+2,Báo Thanh Niên,Kenh,KenhBaoTNien
+3,Báo Tuổi Trẻ,Kenh,KenhBaoTTre
+4,Google,Kenh,KenhGoogle
+5,Thanh Niên Online,Kenh,KenhThanhnienOL
+6,Facebook,Kenh,KenhFacebook
+7,Băng rôn,Kenh,KenhBangron
+8,Tờ rơi,Kenh,KenhToroi
+9,Người quen,Kenh,KenhNguoiquen
+10,VnExpress,Kenh,KenhVnExpress
+11,Đơn vị liên kết,Hinhthuc,HinhthucDvLienket
+12,Báo Thanh Niên,Hinhthuc,HinhthucBaoTNien
+13,Báo Tuổi Trẻ,Hinhthuc,HinhthucBaoTTre
+14,Google,Hinhthuc,HinhthucGoogle
+15,Thanh Niên Online,Hinhthuc,HinhthucThanhnienOL
+16,Facebook,Hinhthuc,HinhthucFacebook
+17,Băng rôn,Hinhthuc,HinhthucBangron
+18,Tờ rơi,Hinhthuc,HinhthucToroi
+19,Người quen,Hinhthuc,HinhthucNguoiquen
+20,VnExpress,Hinhthuc,HinhthucVnExpress

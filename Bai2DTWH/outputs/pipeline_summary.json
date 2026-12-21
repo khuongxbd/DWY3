@@ -1,0 +1,83 @@
+{
+  "total_valid_rows": 32810,
+  "train_rows": 26248,
+  "test_rows": 6562,
+  "channel_stats": {
+    "avg_channels_all": 1.533,
+    "avg_channels_selected": 2.381
+  },
+  "summary_metrics": {
+    "RF_CoNam_Full": {
+      "Micro_F1": 0.4092,
+      "Macro_F1": 0.1356,
+      "Hamming_Loss": 0.0938
+    },
+    "RF_KhongNam_Full": {
+      "Micro_F1": 0.3992,
+      "Macro_F1": 0.1287,
+      "Hamming_Loss": 0.0952
+    },
+    "RF_KhongNam_2018_2024": {
+      "Micro_F1": 0.2924,
+      "Macro_F1": 0.1037,
+      "Hamming_Loss": 0.1226
+    },
+    "RF_Temporal_Test2024": {
+      "Micro_F1": 0.2645,
+      "Macro_F1": 0.0794,
+      "Hamming_Loss": 0.1372
+    }
+  },
+  "top5_confusion_matrices": {
+    "Kenh_Google": [
+      [
+        4143,
+        440
+      ],
+      [
+        1319,
+        660
+      ]
+    ],
+    "Hinhthuc_Google": [
+      [
+        4872,
+        39
+      ],
+      [
+        1575,
+        76
+      ]
+    ],
+    "Kenh_NguoiQuen": [
+      [
+        4625,
+        301
+      ],
+      [
+        905,
+        731
+      ]
+    ],
+    "Hinhthuc_Facebook": [
+      [
+        4990,
+        2
+      ],
+      [
+        1569,
+        1
+      ]
+    ],
+    "Hinhthuc_NguoiQuen": [
+      [
+        5246,
+        74
+      ],
+      [
+        1107,
+        135
+      ]
+    ]
+  }
+}

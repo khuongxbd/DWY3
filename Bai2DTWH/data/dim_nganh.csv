@@ -1,0 +1,55 @@
+ProgramKey,ProgramCode,ProgramName
+0,,Không xác định
+1,1.0,Tốt nghiệp PTTH
+2,2.0,Đang học Đại học hoặc Cao đẳng
+3,3.0,Đã tốt nghiệp Đại học
+4,4.0,Đang theo học Cao học
+5,5.0,Đã tốt nghiệp Sau đại học
+6,6.0,Kế toán
+7,7.0,Kế toán (từ TC lên ĐH)
+8,8.0,Quản trị kinh doanh TX
+9,9.0,Kế toán TX
+10,10.0,Ngôn ngữ Anh
+11,11.0,Ngôn ngữ Anh
+12,12.0,Luật
+13,13.0,Luật (Bằng 2)
+14,14.0,Kế toán trưởng
+15,15.0,Tiếng Anh giao tiếp ngành Điều dưỡng
+16,16.0,Phó giáo sư
+17,17.0,Giáo sư
+18,18.0,Quản lý nhà nước
+19,19.0,Quản trị kinh doanh
+20,20.0,Quản lý nhà nước (Bằng 2)
+21,21.0,Học thử
+22,22.0,Kế toán (ĐH khối ngành Kinh tế)
+23,23.0,Kế toán (Bằng 2)
+24,24.0,"Kế toán (Bằng 2, ĐH chuyên ngành khác)TX"
+25,25.0,"Kế toán (Bằng 2, từ CĐ lên ĐH, ĐH CN Kinh tế)TX"
+26,26.0,Quản lý nhà nước TX
+27,27.0,Quản lý nhà nước (Bằng 2) TX
+28,28.0,Luật TX
+29,29.0,Luật
+30,30.0,Kế toán (CĐ chuyên ngành Kế toán)
+31,31.0,Luật (văn bằng 2) 2024
+32,32.0,Ngôn ngữ Anh 2024
+33,33.0,Ngôn ngữ Anh (văn bằng 2) 2024
+34,34.0,Luật 2024
+35,35.0,Kế toán (văn bằng 2) 2024
+36,36.0,Kế toán 2024
+37,37.0,Quản lý nhà nước (văn bằng 2) 2024
+38,38.0,Quản lý nhà nước 2024
+39,39.0,Quản trị kinh doanh 2024
+40,40.0,Kế toán (từ TC lên ĐH) 2024
+41,41.0,Kế toán (từ CD lên ĐH) 2024
+42,42.0,Quản trị kinh doanh (văn bằng 2) 2024
+43,43.0,Quản trị kinh doanh (từ CĐ lên ĐH) 2024
+44,44.0,Quản trị kinh doanh (từ TC lên ĐH) 2024
+45,45.0,Thương mại điện tử
+46,46.0,Thương mại điện tử (từ TC lên ĐH)
+47,47.0,Thương mại điện tử (từ CĐ lên ĐH)
+48,48.0,Thương mại điện tử ( VB2)
+49,49.0,Ngôn ngữ Anh (văn bằng 2)
+50,50.0,Luật (từ CD lên ĐH) 2024
+51,51.0,Luật (từ TC lên ĐH) 2024
+52,52.0,Quản lý nhà nước (từ TC lên ĐH) 2024
+53,53.0,Quản lý nhà nước (từ CĐ lên ĐH) 2024

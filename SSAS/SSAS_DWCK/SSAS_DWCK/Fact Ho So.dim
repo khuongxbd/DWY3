@@ -1,0 +1,309 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="cd134b94-50c2-4ac6-9724-74436b89153f" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Ho So</ID>
+  <Name>Fact Ho So</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="334ce72a-7165-45b3-8179-b1f913693ac7">
+    <DataSourceViewID>DWCK</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="8140cfb0-6e9f-47b9-be1f-324ad2e28238">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="d433b1f9-ee95-4eaa-b643-19a054fed3a0">
+      <ID>Application Key</ID>
+      <Name>Application Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e131f8ac-e5f7-440e-af73-aa7200a2eee7">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="70e090b4-7461-4bbf-860a-d2827760838d">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>ApplicationKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="1ea8e3f2-f83f-4ac6-9528-91aa49247d16">
+          <AttributeID>Applicant Key</AttributeID>
+          <Name>Applicant Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="dca2ba49-fa82-4c5b-a0a5-9decd51f82ac">
+          <AttributeID>Ethnicity Key</AttributeID>
+          <Name>Ethnicity Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ed21725e-b687-40d5-8a14-9422bd6e0007">
+          <AttributeID>Applicant Type Key</AttributeID>
+          <Name>Applicant Type Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="86f369c3-1b0b-4b3b-8e95-e06fe730f248">
+          <AttributeID>Submit Date Key</AttributeID>
+          <Name>Submit Date Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a90b2e88-d757-4370-877e-5e09be97f3f9">
+          <AttributeID>Created Date Key</AttributeID>
+          <Name>Created Date Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1012ffe4-4b07-41e3-a429-e310773e2c42">
+          <AttributeID>Religion Key</AttributeID>
+          <Name>Religion Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d859e04d-253d-46a8-9ad0-10337d53bd06">
+          <AttributeID>Gender Key</AttributeID>
+          <Name>Gender Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="165980f0-67b3-4485-b261-dd0b75c654bb">
+          <AttributeID>Education Level Key</AttributeID>
+          <Name>Education Level Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e64c49a9-30c5-4388-a6ef-26d98349b274">
+          <AttributeID>Province Key</AttributeID>
+          <Name>Province Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3c22d784-ca16-4755-836b-c88b68eba461">
+          <AttributeID>Nationality Key</AttributeID>
+          <Name>Nationality Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="53382c0d-b9c2-4095-8bac-97374632ab60">
+          <AttributeID>Current Status Key</AttributeID>
+          <Name>Current Status Key</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ce5252ff-ff51-4224-a416-dd1387dea874">
+      <ID>Applicant Key</ID>
+      <Name>Applicant Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="83ff13d0-ff75-44c3-883a-ee213ad142b2">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="cb496f2e-c4ed-48a7-ab15-a83cb0580523">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>ApplicantKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8b29736e-9b70-4388-bfe5-3bfc69c4d87e">
+      <ID>Ethnicity Key</ID>
+      <Name>Ethnicity Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e53e6f66-49e5-4342-a840-2ba32b321e0b">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c9e97b98-a54a-4cfe-82aa-91f080b94b3d">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>EthnicityKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="82108d13-ea49-402e-8193-93e33c32ab44">
+      <ID>Applicant Type Key</ID>
+      <Name>Applicant Type Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7b248e0e-fec9-4f88-955f-bf21938fe39a">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2daffad6-9949-452c-afed-f38425e4e0c8">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>ApplicantTypeKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="605a0088-92e3-40a5-959a-4e2c176c2e26">
+      <ID>Submit Date Key</ID>
+      <Name>Submit Date Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="74130674-07e1-41fe-b069-7dff4e2ffe5c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9f47ffbe-b876-4811-99c2-d8f3b0242b34">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>SubmitDateKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fe2012fe-d582-4f90-9127-3f89aab14b78">
+      <ID>Created Date Key</ID>
+      <Name>Created Date Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="27639a13-9083-44ce-b47d-5de5440280f6">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="213b662b-4817-4982-a9e8-3de54c6c597c">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>CreatedDateKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="25fc273e-3266-42c3-a8f4-961eabf3eafc">
+      <ID>Religion Key</ID>
+      <Name>Religion Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="609acef7-019c-460a-9e9c-6ed524afb268">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b8182cf0-f6a0-403a-8570-1a0c234c3d92">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>ReligionKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7b24c3ec-0c59-4e28-b354-f7dcc6850ff9">
+      <ID>Gender Key</ID>
+      <Name>Gender Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a1d54aca-6df0-4862-b274-34d22399c8eb">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e429a94c-e6f7-4635-a948-b8e483f59355">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>GenderKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="dbfa20b4-3a4f-405d-a891-fb2c64313a3f">
+      <ID>Education Level Key</ID>
+      <Name>Education Level Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="cede4bad-2792-4fb1-be40-159aa9152e1c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8a49a1ce-89be-4ee2-aa1e-947f893f9ac0">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>EducationLevelKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="78229c22-215c-4304-aa93-e9b12d1266dc">
+      <ID>Province Key</ID>
+      <Name>Province Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3acb7973-6722-404a-8c32-bd6efd282ad9">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="60c8653f-393a-47a8-90da-20d741cd8d3a">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>ProvinceKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a12df5a3-fb18-4e72-b86e-f1ce687e0996">
+      <ID>Nationality Key</ID>
+      <Name>Nationality Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="096f1816-8d11-4bc7-b8c9-9d03bf32543e">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4dbcc00f-4f7c-43c9-9b82-b14529ef685e">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>NationalityKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="037ede11-9674-470e-85cf-189ce7677026">
+      <ID>Current Status Key</ID>
+      <Name>Current Status Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0b7d5b39-6078-4a58-beb2-459d2b47c7aa">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f08467fd-d02c-44dd-8d34-a1299a7e1268">
+            <TableID>dbo_FactHoSo</TableID>
+            <ColumnID>CurrentStatusKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
